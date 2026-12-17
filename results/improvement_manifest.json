@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "model": "Gemma 4 E2B-it (QAT Q4_0 GGUF)",
+  "fewshot_pubids": [
+    16498158,
+    28143468,
+    12855939,
+    26852225,
+    26505821
+  ],
+  "config": "configs/improvement.yaml",
+  "finished_utc": "2026-12-17T07:57:08Z"
+}

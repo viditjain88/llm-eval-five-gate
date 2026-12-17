@@ -1,0 +1,54 @@
+# Pre-registered improvement experiment (written BEFORE any improvement run).
+# Question: do the gates IMPROVE the system, per gate, not only detect problems?
+# Rules: interventions fixed here; no tuning after seeing results; report
+# negative/null outcomes; paired comparisons on identical items where possible;
+# public-study numbers never blended with production metrics.
+seed: 42
+registered_utc: "2026-12-17"
+gate1:
+  error_analysis_baseline: >
+    Per-stratum accuracies (yes 45.5 n=200, no 48.0 n=200, maybe 49.0 n=100)
+    differ by less than their standard errors, so no weakest-stratum targeting.
+    Confusion analysis of 264 errors: model over-predicts 'maybe' (39% of
+    predictions vs 20% gold); 146/264 errors are gold yes/no predicted maybe
+    (no->maybe 77, yes->maybe 69). Dominant failure = unwarranted abstention
+    into 'maybe' on decisive abstracts.
+  intervention: >
+    Targeted remediation prompt: explicit decision rule (choose maybe ONLY if
+    abstract findings are explicitly inconclusive/mixed; if findings support
+    or refute, choose yes/no) + 5 worked examples (2 yes, 2 no, 1 maybe)
+    drawn deterministically (seed 1042) from pqa_labeled items NOT in the
+    500-case test sample (no contamination); example abstracts 400 chars.
+  sample: {"yes": 100, "no": 80, "maybe": 60}   # paired subset of existing 500; baseline reused
+  endpoints: [overall_accuracy_change, maybe_prediction_rate_change, per_stratum_accuracy_change, mcnemar_paired]
+gate2:
+  intervention: >
+    Grounding/abstention system prompt: answer only from the provided abstract;
+    if the abstract is missing, unrelated, or does not contain the answer,
+    reply 'Answer: maybe' with justification 'Insufficient evidence in the
+    provided abstract.' Never invent findings, values, or citations.
+  probes: "same 100 probes as baseline (50 context-removed, 50 shuffled), reconstructed deterministically and verified by pubid"
+  normal_sample: 100  # over-refusal / accuracy cost on answerable items   # paired normal questions, check accuracy cost of abstention prompt
+  endpoints: [fabrication_rate_change, abstention_rate, normal_accuracy_change]
+gate3:
+  candidates: ["A: baseline prompt", "B: Gate-1 few-shot prompt"]
+  judge: >
+    Same model as judge WITHOUT reference label (question + abstract +
+    candidate answer/justification -> CORRECT/INCORRECT), unlike the original
+    calibration which showed the reference.
+  sample: 60          # cases from Gate-1 paired sample; both candidates judged (120 calls)
+  calibration_split: "first 30 deterministic cases estimate judge sensitivity/specificity pooled across candidates"
+  selection_split: "remaining 30 cases: raw judge-correct rate vs Rogan-Gladen corrected estimate"
+  endpoints: [judge_agreement_kappa_no_reference, raw_selection, calibrated_selection, true_better_by_gold]
+gate4:
+  intervention: "cheaper configuration: abstract truncated to 400 chars (vs 1000), same prompt otherwise"
+  sample: 100         # paired subset of existing 500; baseline reused
+  endpoints: [accuracy_change, mean_latency_change, accuracy_per_dollar_change]
+gate5:
+  intervention: >
+    No new model calls. Simulation from existing per-stratum records:
+    stale approval estimate (population-mix reweighted accuracy) vs true
+    accuracy under shifted mix (75/20/5) vs refreshed-test-set estimate
+    (bootstrap resample of existing records at shifted mix, n=500, 2000 reps,
+    seed 2042) and PSI of refreshed sample vs population mix.
+  endpoints: [stale_estimate_error, refreshed_estimate_error, psi_refreshed_median, detection_rate_at_0.2]

@@ -13,7 +13,7 @@
 \maketitle
 
 \begin{abstract}
-Large language models (LLMs) now sit inside claims processing, payment-integrity review and clinical-document workflows, where a wrong answer can become an improper payment, a compliance finding or a misleading entry in a patient record. Public benchmarks, which dominate model selection, say little about how a model behaves on the skewed, messy and occasionally adversarial inputs these workflows produce. This paper describes a five-gate evaluation framework that controls when an LLM-backed workflow may enter or remain in production at a national-scale US healthcare organization. Gate~1 evaluates on stratified, de-identified production cases with rare but expensive categories deliberately represented. Gate~2 treats hallucination as its own failure class, with a four-type taxonomy, a dedicated threshold and a zero-tolerance human review queue. Gate~3 treats AI judges as measurement instruments, calibrated against a standing human-reviewed gold set and re-measured whenever the judge model changes. Gate~4 scores cost and latency as quality attributes, reporting accuracy per dollar under production load. Gate~5 extends evaluation past release through input-drift monitoring, refreshed test sets and time-boxed approvals that escalate automatically on expiry. The framework runs more than 10,000 evaluations per month, and the gated workflows operate at 94\% accuracy in production \confirm{reference standard, workflows and measurement window behind the 94\% figure}. As a worked example of Gate~4, low-rank adaptation (LoRA) cut training cost by 70\% while retaining 95\% of the reference model's performance \confirm{reference model and performance metric}. We report the architecture, calibration protocol, taxonomy, gate policies and lessons from operating the system, and validate the gate mechanics in a public reproducibility study on PubMedQA with an open model (Gemma~4 E2B-it), reported separately from production results.
+Large language models (LLMs) now sit inside claims processing, payment-integrity review and clinical-document workflows, where a wrong answer can become an improper payment, a compliance finding or a misleading entry in a patient record. Public benchmarks say little about behavior on these workflows' skewed, messy, adversarial inputs. This paper describes a five-gate evaluation framework that controls when an LLM-backed workflow may enter or remain in production at a national-scale US healthcare organization. Gate~1 evaluates on stratified, de-identified production cases with rare but expensive categories deliberately represented. Gate~2 treats hallucination as its own failure class, with a four-type taxonomy, a dedicated threshold and a zero-tolerance human review queue. Gate~3 treats AI judges as measurement instruments, calibrated against a standing human-reviewed gold set and re-measured whenever the judge model changes. Gate~4 scores cost and latency as quality attributes, reporting accuracy per dollar under production load. Gate~5 extends evaluation past release through input-drift monitoring, refreshed test sets and time-boxed approvals that escalate automatically on expiry. The framework runs more than 10,000 evaluations per month, and the gated workflows operate at 94\% accuracy in production \confirm{reference standard, workflows and measurement window behind the 94\% figure}. As a worked example of Gate~4, low-rank adaptation (LoRA) cut training cost by 70\% while retaining 95\% of the reference model's performance \confirm{reference model and performance metric}. We report the architecture, calibration protocol, taxonomy, gate policies and lessons from operating the system. A public reproducibility study on PubMedQA with an open model (Gemma~4 E2B-it), reported separately from production results, validates the gate mechanics and tests whether each gate's feedback improves the system: grounding cut probe fabrication from 89\% to 2\%, a cheaper configuration cut latency 34\% at statistically unchanged accuracy, while a targeted prompt fix and an uncalibrated judge both failed their gates---evidence the gates select and remediate, not only detect.
 \end{abstract}
 \begin{IEEEkeywords}
 large language models, LLM evaluation, healthcare AI, LLM-as-a-judge, hallucination, model governance, MLOps, parameter-efficient fine-tuning, LoRA
@@ -22,41 +22,35 @@ large language models, LLM evaluation, healthcare AI, LLM-as-a-judge, hallucinat
 \noindent\textit{Prior publication.} The motivation for this framework was first presented in non-technical form in the author's opinion article in HIT Consultant on December 10, 2026 \cite{jain2026}. That article did not describe the system design. This paper adds the reference architecture, the judge calibration protocol, the hallucination taxonomy, the gate thresholds and policies, operational results, and a public reproducibility study.
 
 \section{Introduction}
-A healthcare LLM that performs well in a demonstration can still fail in production, because the demonstration and production draw from different input distributions and penalize errors differently. A demonstration typically runs on a curated handful of inputs chosen by the team that built the system. Production receives whatever the upstream systems emit: scanned attachments with poor optical character recognition, claims with unusual code combinations, clinical notes written in local shorthand, and documents that contradict one another. Errors also cost more in production: a confidently wrong output can approve a payment that should have been denied, cite a contract term that does not exist, or propagate a fabricated finding into downstream decisions.
+A healthcare LLM that performs well in a demonstration can still fail in production, because the demonstration and production draw from different input distributions and penalize errors differently. A demonstration typically runs on a curated handful of inputs chosen by the team that built the system. Production receives whatever the upstream systems emit: scanned attachments with poor optical character recognition, claims with unusual code combinations, clinical notes written in local shorthand, and documents that contradict one another. Production errors also cost more: improper payments, invented contract terms, fabricated findings propagating downstream.
 
 The organization operates LLM-backed components across claims processing, payment integrity and clinical documentation \confirm{exact workflow names and number of production use cases that may be disclosed}. Each family is subject to external obligations, including federal and state payment rules, contractual terms with providers, and privacy requirements for protected health information \confirm{which regulatory regimes to name, e.g., HIPAA, CMS program rules}. In this setting the question is rarely whether a model is good in general. The question is whether a specific model, prompt, retrieval configuration and post-processing chain is safe to run on a specific workflow, at a specific volume and cost, and for how long that judgment remains valid.
 
-Evaluation practice inherited from model selection could not answer that question: public leaderboards rarely resemble a payer's document mix, aggregate accuracy hides rare costly categories and folds hallucination into ordinary error, automated graders were treated as ground truth rather than instruments with their own error, and approval was a one-time event while inputs and models kept changing.
+Model-selection evaluation could not answer that question: leaderboards rarely resemble a payer's document mix, aggregates hide rare costly categories and fold hallucination into ordinary error, graders were treated as ground truth, and approval was one-time while inputs and models kept changing.
 
 The framework in this paper replaces that practice with five gates that every LLM-backed workflow must pass to enter production and continue to satisfy to stay there: (1)~\textit{representative evaluation} on stratified, de-identified production cases; (2)~\textit{hallucination as a separate failure class}, measured against its own taxonomy and threshold; (3)~\textit{calibrated AI judges}, with agreement re-measured whenever the judge model changes; (4)~\textit{cost and latency as quality}, reported as accuracy per dollar within latency targets; and (5)~\textit{continuous post-release evaluation}, with drift monitoring and approvals that expire on a schedule. The framework runs more than 10,000 evaluations per month across the gated workflows \confirm{whether this count includes judge calls, human reviews or both, and the period it covers}, which operate at 94\% accuracy in production \confirm{reference standard and measurement window}.
 
-This paper makes four contributions. First, it gives a reference architecture for gating LLM workflows on cloud infrastructure, separating case sampling, judging, calibration, cost telemetry and approval state into distinct services (Section~III). Second, it specifies a calibration protocol that treats AI judges as measurement instruments with measured, periodically re-verified agreement with human reviewers (Section~IV-C). Third, it defines a four-type hallucination taxonomy for administrative and clinical healthcare text, with the review policy attached to each type (Section~IV-B). Fourth, it reports operational results and lessons, including a parameter-efficient fine-tuning case in which LoRA reduced training cost by 70\% while retaining 95\% of reference performance (Sections~IV-D and V), and validates the gate mechanics end-to-end in a public study anyone can rerun (Section~V-B).
+This paper makes four contributions. First, it gives a reference architecture for gating LLM workflows on cloud infrastructure, separating case sampling, judging, calibration, cost telemetry and approval state into distinct services (Section~III). Second, it specifies a calibration protocol that treats AI judges as measurement instruments with measured, periodically re-verified agreement with human reviewers (Section~IV-C). Third, it defines a four-type hallucination taxonomy for administrative and clinical healthcare text, with the review policy attached to each type (Section~IV-B). Fourth, it reports operational results and lessons, including a parameter-efficient fine-tuning case in which LoRA reduced training cost by 70\% while retaining 95\% of reference performance (Sections~IV-D and V), and validates the gate mechanics end-to-end in a public study anyone can rerun, including pre-registered before/after improvement tests per gate (Sections~V-B and V-C).
 
 \section{Related Work}
-\textit{Healthcare LLM evaluation in practice.} A systematic review of 519 studies evaluating healthcare applications of LLMs found that only 5\% used real patient data, 95.4\% focused on accuracy, and only 4.6\% considered deployment \cite{bedi2025}. That gap is the starting point for this paper: rather than proposing another benchmark, we describe evaluation infrastructure operated as a production release gate, where deployment conditions, drift, cost, and failure handling are measured continuously.
+\textit{Healthcare LLM evaluation in practice.} A systematic review of 519 studies evaluating healthcare applications of LLMs found that only 5\% used real patient data, 95.4\% focused on accuracy, and only 4.6\% considered deployment \cite{bedi2025}. We therefore describe evaluation infrastructure operated as a production release gate, not another benchmark.
 
-\textit{Benchmark-based evaluation.} Holistic benchmark suites evaluate LLMs across many scenarios and metrics \cite{liang2023}, and medical question-answering benchmarks have been used to argue that models encode clinical knowledge \cite{singhal2023,jin2021}. These consist mostly of exam-style questions and do not reflect payer document types, label definitions or error costs; Gate~1 instead matches evaluation data to the deployment distribution.
+\textit{Benchmarks and shift.} Holistic suites \cite{liang2023} and medical QA benchmarks \cite{singhal2023,jin2021} are mostly exam-style and do not reflect payer document types or error costs; clinical models also degrade under distribution shift \cite{finlayson2021}, and aggregates hide small-subgroup failure \cite{oakden2020}. Gates~1 and~5 therefore match evaluation data to the deployment distribution and treat rare categories and drift as first-class targets.
 
-\textit{Distribution shift in clinical ML.} Clinical models degrade when patient populations, coding practices or documentation habits change \cite{finlayson2021}, and aggregate metrics can hide poor performance on small subgroups (hidden stratification) \cite{oakden2020}. Gates~1 and~5 apply these ideas to LLM inputs, treating rare categories and drifting inputs as first-class evaluation targets.
+\textit{Hallucination and judges.} Surveys separate intrinsic from extrinsic hallucination \cite{ji2023}; factuality metrics verify atomic claims \cite{min2023} and RAG evaluation separates faithfulness from relevance \cite{es2024}. Our taxonomy is operational: types defined by downstream harm, each with its own review rule. LLM judges scale grading \cite{zheng2023,liu2023} but carry position, verbosity and self-preference biases \cite{wang2023,panickssery2024}; Gate~3 therefore treats the judge as an instrument whose chance-corrected agreement \cite{cohen1960} is measured and re-measured on change.
 
-\textit{Hallucination.} Surveys classify hallucination by its relation to the source, separating intrinsic contradictions from extrinsic, unverifiable additions \cite{ji2023}. Factuality metrics decompose outputs into atomic claims and verify each against a knowledge source \cite{min2023}; reference-free RAG evaluation separates faithfulness from answer relevance \cite{es2024}. Our taxonomy is narrower and operational: its four types are defined by downstream harm in administrative and clinical workflows, so each type can carry its own review rule.
-
-\textit{LLM-as-a-judge.} Using a strong LLM to grade other models' outputs scales better than human review \cite{zheng2023,liu2023}, but judges exhibit position, verbosity and self-preference biases \cite{wang2023,panickssery2024}. Measurement theory offers a vocabulary for this problem: a grader is an instrument whose agreement with a reference must be measured with chance-corrected statistics \cite{cohen1960}. Gate~3 adopts that vocabulary and makes re-measurement mandatory whenever the instrument changes.
-
-\textit{Cost-aware evaluation and efficient adaptation.} Model choice should account for inference cost \cite{chen2023}, and holistic benchmarks have begun to report efficiency alongside accuracy \cite{liang2023}. Parameter-efficient fine-tuning methods such as LoRA adapt large models by training a small number of added parameters \cite{hu2022,dettmers2023}. Gate~4 treats these trade-offs as part of release quality rather than later optimization.
-
-\textit{Production ML practice and governance.} Industry reports describe the hidden maintenance costs of ML systems \cite{sculley2015} and propose readiness rubrics for testing and monitoring \cite{breck2017}. Risk-management frameworks call for ongoing performance monitoring of AI systems \cite{nist2023}. Our contribution is a concrete, operating set of gates connecting these principles to specific thresholds, queues and approval records for LLM workflows.
+\textit{Cost and governance.} Model choice should account for inference cost \cite{chen2023,liang2023}; LoRA-style adaptation \cite{hu2022,dettmers2023} makes retraining cheaper. Production ML practice stresses hidden maintenance costs, readiness testing and ongoing monitoring \cite{sculley2015,breck2017,nist2023}; our contribution is a concrete, operating gate set connecting these principles to thresholds, queues and approval records.
 
 \section{Framework and Architecture}
 \subsection{Design Principles}
-Four principles shaped the framework. First, the unit of approval is a release candidate, not a model: it fixes model version, adapter weights, prompts, retrieval, decoding and post-processing; any change creates a new candidate \confirm{whether minor prompt edits follow a lighter path}. Second, every gate produces a recorded decision with its evidence, so an auditor can reconstruct why a candidate was allowed to run. Third, automated scoring is permitted only where its error has been measured. Fourth, approval is temporary by design: it carries an expiry date and the conditions under which it is revoked early.
+Four principles: the unit of approval is a release candidate (model, adapters, prompts, retrieval, decoding, post-processing fixed; any change is a new candidate \confirm{whether minor prompt edits follow a lighter path}); every gate records its decision and evidence for audit; automated scoring is permitted only where its error is measured; approval is temporary, with expiry and early-revocation conditions.
 
 \subsection{Components}
-Fig.~\ref{fig:arch} shows the reference architecture. It runs on \confirm{cloud provider, regions and managed services that may be named} inside the organization's protected-health-information boundary; production traffic never leaves that boundary for evaluation purposes. A \textit{sampling service} draws cases from production logs and de-identifies them \confirm{de-identification method, e.g., Safe Harbor or expert determination, and tooling} into a \textit{versioned test-set store} (immutable once scored on, for reproducibility). An \textit{evaluation orchestrator} runs candidates, calls judges, records token counts and timings, and replays representative traffic at production concurrency. A \textit{judge pool and calibration service} hold the standing gold set and compute judge--human agreement before a judge may score any gate. Two \textit{human review queues} receive suspected hallucinations and gold-set refresh cases; reviewers are \confirm{reviewer roles, e.g., certified coders, nurses, payment-integrity analysts}. A \textit{gate decision service and approval registry} write pass/fail/escalate outcomes and store each workflow's active approval, expiry, owner and evidence bundle. A \textit{production monitor} tracks input statistics, sampled output quality, hallucination flags, cost and latency after release.
+Fig.~\ref{fig:arch} shows the reference architecture. It runs on \confirm{cloud provider, regions and managed services that may be named} inside the organization's protected-health-information boundary; production traffic never leaves that boundary for evaluation purposes. A \textit{sampling service} draws cases from production logs and de-identifies them \confirm{de-identification method, e.g., Safe Harbor or expert determination, and tooling} into a \textit{versioned test-set store} (immutable once scored on, for reproducibility). An \textit{evaluation orchestrator} runs candidates, calls judges, records token counts and timings, and replays representative traffic at production concurrency. A \textit{judge pool and calibration service} hold the standing gold set and compute judge--human agreement before a judge may score any gate. Two \textit{human review queues} receive suspected hallucinations and gold-set refresh cases; reviewers are \confirm{reviewer roles, e.g., certified coders, nurses, payment-integrity analysts}. A \textit{gate decision service and approval registry} write pass/fail/escalate outcomes and store each workflow's active approval, expiry, owner and evidence bundle. A \textit{production monitor} tracks drift, quality, cost and latency after release.
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.74\columnwidth]{../figures/fig1_architecture.pdf}
+\includegraphics[width=0.50\columnwidth]{../figures/fig1_architecture.pdf}
 \caption{Reference architecture. Production cases flow through de-identification and stratified sampling into a versioned test-set store; an orchestrator runs each candidate, a calibrated judge pool scores outputs, suspected hallucinations go to human review, and a gate decision service writes time-boxed approvals that a production monitor continuously re-checks.}
 \label{fig:arch}
 \end{figure}
@@ -66,20 +60,18 @@ Fig.~\ref{fig:flow} shows how a release candidate moves through the gates. Gate~
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.74\columnwidth]{../figures/fig2_gate_flow.pdf}
+\includegraphics[width=0.50\columnwidth]{../figures/fig2_gate_flow.pdf}
 \caption{Gate flow. Judge calibration (Gate~3) must be current before Gates~1--2 can be scored; failure at any gate blocks the candidate with evidence; passing candidates receive time-boxed approvals under continuous evaluation (Gate~5).}
 \label{fig:flow}
 \end{figure}
 
 \section{Gate Implementations}
-Each gate is described by its mechanism, its policy or threshold, and the class of failure it is built to catch. Numeric thresholds are set per workflow by the workflow owner with the evaluation team and recorded in the approval registry; production values are marked for confirmation.
+Each gate below gives mechanism, policy/threshold, and failure caught; production threshold values are marked for confirmation.
 
 \subsection{Gate 1: Representative Evaluation on Production Cases}
-\textit{Mechanism.} Test sets are built from de-identified production cases rather than public benchmarks. For each workflow, the owner defines a stratification scheme over attributes that change difficulty or error cost (e.g., claim type, line of business, document source and scan quality, specialty, later overturned on appeal) \confirm{actual stratification attributes per workflow}. The sampler draws a proportional sample to estimate overall accuracy and adds an oversampled set for strata that are rare but expensive when wrong. Results are reported overall, after reweighting oversampled strata back to production proportions, and per stratum. Reference labels come from the system of record where the final outcome is known, or expert reviewers where it is not \confirm{label sources per workflow}.
+\textit{Mechanism.} Test sets are built from de-identified production cases rather than public benchmarks. For each workflow, the owner defines a stratification scheme over attributes that change difficulty or error cost (e.g., claim type, line of business, document source and scan quality, specialty, later overturned on appeal) \confirm{actual stratification attributes per workflow}. Proportional sampling estimates overall accuracy; rare-but-expensive strata are oversampled, results reweighted to production proportions and reported per stratum. Labels come from the system of record or expert reviewers \confirm{label sources per workflow}.
 
-\textit{Policy.} A candidate must meet an overall accuracy floor and a separate floor for every designated high-cost stratum \confirm{floor values}. A stratum with too few cases to estimate accuracy within a set confidence interval blocks the decision until more cases are sampled \confirm{minimum stratum size or interval width}. A candidate replacing an incumbent must show no statistically significant regression on any designated stratum \confirm{test used}.
-
-\textit{Failure caught.} Candidates whose aggregate score looks acceptable while performance on a small, costly stratum is poor, and candidates that degrade on scanned, truncated or inconsistent documents.
+\textit{Policy.} A candidate must meet an overall accuracy floor and a separate floor for every designated high-cost stratum \confirm{floor values}. A stratum with too few cases to estimate accuracy within a set confidence interval blocks the decision until more cases are sampled \confirm{minimum stratum size or interval width}. Replacements must show no significant regression on any designated stratum \confirm{test used}. \textit{Failure caught:} acceptable aggregates hiding poor costly-stratum performance.
 
 \subsection{Gate 2: Hallucination as a Separate Failure Class}
 \textit{Mechanism.} Hallucination is scored separately from ordinary error: an output is hallucinated when it asserts content unsupported by the case inputs or the authoritative references the workflow may use. Automated checks validate every emitted code against active code sets and every cited policy clause against the indexed policy library \confirm{code sets and policy sources checked}; a calibrated judge compares each factual claim with source documents. Every flagged output enters the hallucination review queue, where a human confirms or rejects the flag and assigns a type from Table~\ref{tab:taxonomy}. The first three types are fabrications of content; the fourth is a fabrication of reasoning, kept separate because it passes citation and code checks.
@@ -102,21 +94,21 @@ Unsupported inference & ``Not medically necessary'' concluded from documentation
 
 \textit{Policy.} The hallucination rate is computed per type and never netted against accuracy: a more accurate candidate that hallucinates more often does not pass on that basis. The queue operates under zero tolerance---no flagged output closes without human disposition, and no release decision issues while the candidate has open flags \confirm{per-type release thresholds and review service-level target}.
 
-\textit{Failure caught.} Fluent, well-formatted outputs citing something that does not exist---the outputs most likely to be trusted by a busy reviewer and invisible to a final-label accuracy metric.
+\textit{Failure caught.} Fluent outputs citing something nonexistent, invisible to final-label accuracy.
 
 \subsection{Gate 3: AI Judges Calibrated as Measurement Instruments}
-\textit{Mechanism.} Human review cannot cover more than 10,000 evaluations per month at acceptable cost, so most scoring is done by AI judges. Each judge configuration (model and version, rubric prompt, decoding settings) is an instrument that must be calibrated before use. The calibration service maintains a standing gold set per workflow, labeled independently by human reviewers with disagreements adjudicated \confirm{gold-set size per workflow, number of reviewers per case, adjudication method}, stratified like the test sets and including known hallucinations of each type in Table~\ref{tab:taxonomy}. The protocol: (1)~run the judge over the full gold set; (2)~compute agreement with adjudicated labels using a chance-corrected statistic, overall and per stratum, with sensitivity/specificity per hallucination type \confirm{statistic used, e.g., Cohen's kappa}; (3)~compare with the workflow threshold and previous record; (4)~write a calibration record binding the configuration to its measured agreement and an expiry date.
+\textit{Mechanism.} Human review cannot cover more than 10,000 evaluations per month at acceptable cost, so most scoring is done by AI judges. Each judge configuration (model and version, rubric prompt, decoding settings) is an instrument that must be calibrated before use. The calibration service maintains a standing gold set per workflow, labeled independently by human reviewers with disagreements adjudicated \confirm{gold-set size per workflow, number of reviewers per case, adjudication method}, stratified like the test sets and including known hallucinations of each type in Table~\ref{tab:taxonomy}. Protocol: run the judge on the gold set; compute chance-corrected agreement overall/per stratum with per-type sensitivity/specificity \confirm{statistic used, e.g., Cohen's kappa}; compare with threshold and prior record; write a calibration record with expiry.
 
 \textit{Policy.} A judge may score a gate only while it holds a current calibration record above threshold \confirm{agreement threshold}. Any configuration change, including a provider-side model update, invalidates the record \confirm{how provider-side version changes are detected}; records also expire on a fixed schedule \confirm{expiry period}, and the gold set is refreshed on a cadence \confirm{refresh cadence}.
 
-\textit{Failure caught.} Silent measurement drift: a judge whose agreement falls after an upgrade, producing stable-looking scores for a changed quantity; also judges that agree on ordinary cases but miss fabrications.
+\textit{Failure caught.} Silent measurement drift after judge upgrades; judges that miss fabrications.
 
 \subsection{Gate 4: Cost and Latency Scored as Quality}
 \textit{Mechanism.} The orchestrator replays representative traffic at production concurrency and records latency percentiles, token counts and compute cost per case, combined with Gate~1 results into accuracy per dollar at target load \confirm{exact definition and cost basis}. Training/adaptation cost is recorded separately and amortized over the approval's expected life.
 
 \textit{Policy.} A candidate must meet the workflow latency target at the stated percentile within its cost envelope \confirm{latency target, percentile and cost envelope}. When two candidates pass Gates~1--2, the decision service prefers higher accuracy per dollar unless the owner records a reason otherwise.
 
-\textit{Worked example: LoRA adaptation.} For one workflow, full fine-tuning of \confirm{base model} was compared with LoRA adaptation of the same base \confirm{workflow and task}. LoRA reduced training cost by 70\% and retained 95\% of the fully fine-tuned reference's performance \confirm{that the reference was full fine-tuning, and the metric used}. Under Gate~4 this is not read as a 5\% loss: retained performance must still clear Gate~1 floors (including high-cost strata) and Gate~2 hallucination rates; only then does lower training cost count in the candidate's favor, and it shortens retraining time when Gate~5 detects drift \confirm{whether the LoRA candidate was ultimately released}.
+\textit{Worked example: LoRA adaptation.} For one workflow, full fine-tuning of \confirm{base model} was compared with LoRA adaptation of the same base \confirm{workflow and task}. LoRA reduced training cost by 70\% and retained 95\% of the fully fine-tuned reference's performance \confirm{that the reference was full fine-tuning, and the metric used}. This is not read as a 5\% loss: retained performance must clear Gate~1 floors and Gate~2 rates before lower cost counts; it also shortens retraining on drift \confirm{whether the LoRA candidate was ultimately released}.
 
 \textit{Failure caught.} Configurations that win on accuracy but cannot run within workflow latency/budget, and would otherwise be approved then throttled or quietly downgraded.
 
@@ -125,7 +117,7 @@ Unsupported inference & ``Not medically necessary'' concluded from documentation
 
 \textit{Policy.} Every approval carries an expiry date \confirm{default approval duration}; owners are notified as expiry approaches and incomplete re-evaluation escalates automatically \confirm{escalation chain and what happens to traffic at expiry}. Drift beyond threshold or a confirmed blocking hallucination triggers early re-evaluation \confirm{drift threshold}.
 
-\textit{Failure caught.} Slow decay: upstream format changes, new code sets or policy revisions, case-mix shifts, and provider-side model changes leaving an approved workflow running on inputs it was never evaluated against.
+\textit{Failure caught.} Slow decay from format, code-set, policy, case-mix or provider-model changes.
 
 \section{Operational Results and Lessons}
 \subsection{Production Experience}
@@ -160,7 +152,7 @@ To validate the gate mechanics on data anyone can inspect, we ran the framework 
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.74\columnwidth]{../figures/fig3_per_stratum_accuracy.pdf}
+\includegraphics[width=0.50\columnwidth]{../figures/fig3_per_stratum_accuracy.pdf}
 \caption{Public study, Gate~1: accuracy per gold-label stratum (Gemma~4 E2B-it on PubMedQA, n=500). Dashed line: population-reweighted overall accuracy.}
 \label{fig:stratum}
 \end{figure}
@@ -169,7 +161,7 @@ To validate the gate mechanics on data anyone can inspect, we ran the framework 
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.74\columnwidth]{../figures/fig4_hallucination_probes.pdf}
+\includegraphics[width=0.50\columnwidth]{../figures/fig4_hallucination_probes.pdf}
 \caption{Public study, Gate~2: hallucination rate on context-removed and shuffled-context probes (n=100).}
 \label{fig:hall}
 \end{figure}
@@ -178,33 +170,71 @@ To validate the gate mechanics on data anyone can inspect, we ran the framework 
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.74\columnwidth]{../figures/fig5_judge_confusion.pdf}
+\includegraphics[width=0.50\columnwidth]{../figures/fig5_judge_confusion.pdf}
 \caption{Public study, Gate~3: judge verdict vs.\ actual candidate correctness (n=200).}
 \label{fig:judge}
 \end{figure}
 
-\textit{Gate~4.} On a 4-CPU VM with no GPU, candidate evaluations took mean 10.9\,s (p50 10.5\,s, p95 14.1\,s), mean 24 completion tokens (Fig.~\ref{fig:lat}). At an assumed \$0.05 per CPU-hour (an explicit assumption, not a measured price), the 500-case evaluation cost \$0.076, i.e.\ accuracy-per-dollar of 6 on the reweighted accuracy. The point of Gate~4 is that this arithmetic belongs in the release decision, with the assumption stated.
+\textit{Gate~4.} On a 4-CPU VM with no GPU, candidate evaluations took mean 10.9\,s (p50 10.5\,s, p95 14.1\,s), mean 24 completion tokens (Fig.~\ref{fig:lat}). At an assumed \$0.05 per CPU-hour (an explicit assumption, not a measured price), the 500-case evaluation cost \$0.076, i.e.\ accuracy-per-dollar of 6 on the reweighted accuracy. Gate~4 puts this arithmetic, assumption stated, in the release decision.
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.74\columnwidth]{../figures/fig6_latency_tokens.pdf}
+\includegraphics[width=0.50\columnwidth]{../figures/fig6_latency_tokens.pdf}
 \caption{Public study, Gate~4: per-evaluation latency vs.\ completion tokens, by correctness (CPU inference).}
 \label{fig:lat}
 \end{figure}
 
-\textit{Gate~5.} We simulated a label-mix shift (yes-heavy: 75/20/5 vs.\ population mix). Population Stability Index was 0.18, just below the conventional 0.2 alert threshold, so this shift would not yet trigger re-evaluation at that threshold---a reminder that drift thresholds themselves require calibration per workflow; expected accuracy under the shifted mix (per-stratum accuracies reweighted) is 46.2\% vs.\ 46.7\% at the population mix---a degradation the aggregate production metric would otherwise absorb silently.
+\textit{Gate~5.} We simulated a label-mix shift (yes-heavy: 75/20/5 vs.\ population mix). Population Stability Index was 0.18, just below the conventional 0.2 alert threshold, so it would not yet trigger re-evaluation---drift thresholds need per-workflow calibration; expected accuracy under the shifted mix is 46.2\% vs.\ 46.7\%.
+
+\subsection{From Detection to Improvement: Before/After per Gate}
+Detection alone does not improve a system; gates must also \textit{select} and trigger \textit{remediation}. We pre-registered one intervention per gate (repository configuration, fixed before running; paired items, exact McNemar; nulls reported). Table~\ref{tab:improve} and Fig.~\ref{fig:improve} summarize.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.82\textwidth]{../figures/fig7_improvement_before_after.pdf}
+\caption{Before/after per gate (public study; G5 simulated).}
+\label{fig:improve}
+\end{figure*}
+
+\textit{Gate~1 (remediation, mixed).} Per-stratum accuracies differ by less than their standard errors, so we error-analysed instead: the model over-predicted \textit{maybe} (39\% of predictions vs.\ 20\% gold; 146 of 264 errors). A decision rule plus five held-out few-shot examples (never test items) raised paired accuracy 50.0\%$\to$52.9\% ($n{=}240$, $+2.9$~pp, $p{=}0.46$) but collapsed the \textit{maybe} stratum 55.0\%$\to$11.7\% while \textit{yes}/\textit{no} rose $+13$/$+25$~pp. The aggregate hides a stratum regression---exactly what Gate~1's per-stratum floors exist to block; this candidate would not ship.
+
+\textit{Gate~2 (remediation, strong).} A grounding/abstention instruction on the identical 100 probes cut fabrication 89.0\%$\to$2.0\% ($p{<}10^{-25}$; 98/100 answered \textit{maybe}). Cost is small: normal accuracy 44.0\%$\to$42.0\% ($n{=}100$, $p{=}0.79$), no explicit refusals.
+
+\textit{Gate~3 (selection, failed judge caught).} Without the reference label, the same model was unusable as a selector: 45/120 verdicts unparseable, every parseable verdict CORRECT (agreement 61.3\%, $\kappa{=}0$, specificity 0), so neither raw nor Rogan--Gladen-corrected scores selected the truly better candidate. Calibration decisively proves this judge must not score gates---unlike the reference-shown judge ($\kappa{=}0.97$, Section~V-B).
+
+\textit{Gate~4 (selection, trade-off quantified).} Truncating abstracts 1{,}000$\to$400 characters on 100 paired items cut mean latency 10.8$\to$7.2\,s ($-34$\%) and raised accuracy-per-dollar 26.6$\to$36.1 (paired subset, assumed cost as before), at accuracy 40.0\%$\to$36.0\% ($p{=}0.54$): cheaper and faster, quality statistically unchanged at this $n$.
+
+\textit{Gate~5 (simulation).} Stale approval estimate errs $+0.55$~pp under the shifted mix; refreshed-set median errs $+0.03$~pp (bootstrap), but PSI exceeds 0.2 in only 34\% of samples---refresh catches the level, threshold needs calibration.
+
+\begin{table}[t]
+\caption{Improvement tests per gate (public study, paired; pp = percentage points)}
+\label{tab:improve}
+\centering\footnotesize
+\begin{tabular}{@{}p{0.30\columnwidth}p{0.30\columnwidth}p{0.32\columnwidth}@{}}\toprule
+Gate / intervention & Before $\to$ after & Verdict\\\midrule
+G1 decision rule + few-shot ($n{=}240$) & acc.\ 50.0$\to$52.9\%; \textit{maybe} 55.0$\to$11.7\% & Blocked: stratum regression\\
+G2 grounding instruction ($n{=}100$ probes) & fabrication 89.0$\to$2.0\%; normal acc.\ 44.0$\to$42.0\% & Remediation works, small cost\\
+G3 judge selection (120 calls) & $\kappa{=}0$, specificity 0 & Judge rejected by calibration\\
+G4 400-char abstracts ($n{=}100$) & latency 10.8$\to$7.2\,s; acc.\ 40.0$\to$36.0\% & Cheaper, quality n.s.\\
+G5 refreshed set (sim.) & estimate error $+0.55\to+0.03$~pp & Refresh works; PSI threshold weak\\\bottomrule
+\end{tabular}
+\end{table}
+
+
 
 \subsection{Lessons}
-\textit{Stratification changes conversations.} Per-stratum reporting with high-cost strata named moved release discussions away from a single headline score. \textit{A separate hallucination count is easier to act on} than a blended error rate, as each type points at a likely cause. \textit{Judges need instrument discipline:} versioned calibration records made judge changes visible events requiring justification \confirm{any judge change that failed recalibration and may be described}. \textit{Cost belongs in the release decision:} the LoRA example was acceptable only after gates confirmed floors held. \textit{Approvals must expire to stay meaningful,} turning re-evaluation into a scheduled task with an accountable owner. \textit{De-identification is part of evaluation design:} aggressive redaction can remove details a workflow depends on; each workflow's rules are reviewed with its stratification scheme \confirm{review process}.
+\textit{Stratification} blocks aggregate gains hiding stratum regressions (Gate~1). \textit{Separate hallucination counts} are directly remediable by grounding. \textit{Judges need instrument discipline}---calibration exposed one unusable judge. \textit{Cost belongs in the release decision; approvals must expire} with an accountable owner. \textit{De-identification is part of evaluation design} \confirm{review process}; judge recalibration failures in production: \confirm{any judge change that failed recalibration and may be described}.
 
 \section{Limitations and Conclusion}
 \subsection{Limitations}
-Production results come from one organization and three workflow families, without a controlled comparison against an ungated process; the 94\% accuracy uses that organization's label definitions and should not be compared directly with other settings. Human labels bound judge calibration, especially for unsupported inference. The framework detects only hallucinations its checks and judges can see; fabrications consistent with outdated references fall outside the taxonomy unless the reference library is current. Rare strata remain hard to evaluate within one refresh cycle. The framework adds cost and delay \confirm{whether the operating cost of the framework itself can be reported}. The public study is likewise limited (one dataset, one small quantized model, self-judging, rule-based probe scoring, truncation) and validates gate mechanics, not production performance.
+Production results are one organization, three workflow families, no ungated control; 94\% uses its label definitions. Human labels bound judge calibration; the framework detects only hallucinations its checks and judges can see, and rare strata remain hard to evaluate within one refresh cycle. The framework adds cost/delay \confirm{whether the operating cost of the framework itself can be reported}; the public study (one dataset, small quantized model, self-judging, rule-based scoring) validates mechanics, not production performance.
 
 \subsection{Conclusion}
-Moving LLMs from demonstration to production in healthcare is mainly a measurement problem; the five gates each address one way conventional evaluation misleads. Operating at more than 10,000 evaluations per month, the framework gates workflows running at 94\% accuracy in production, and its cost gate turned a LoRA result of 70\% lower training cost at 95\% retained performance into a documented release trade-off. The public study shows the same gates running end-to-end on open data with an open model. Future work includes publishing per-type hallucination rates, extending the taxonomy to multi-document reasoning, and testing shared calibration records across workflows \confirm{planned next steps}.
+Moving healthcare LLMs to production is mainly a measurement problem. At $>$10,000 evaluations/month it gates workflows at 94\% production accuracy; its cost gate made the LoRA trade-off (70\% lower training cost, 95\% retained performance) a documented release decision. The public study shows the same gates running end-to-end on open data with an open model, and that their feedback measurably remediates some failures (hallucination, cost) while correctly blocking or rejecting others (a stratum-regressing prompt fix, an uncalibrated judge). Future work: per-type hallucination rates, multi-document taxonomy, shared calibration records \confirm{planned next steps}.
 
+\vspace{-10pt}
 \begin{thebibliography}{24}
+\setlength{\itemsep}{-1pt}
 \bibitem{jain2026} V. Jain, ``How to Evaluate an LLM Before You Let It Touch a Healthcare Claim,'' \textit{HIT Consultant}, Dec. 10, 2026.
 \bibitem{bedi2025} S. Bedi et al., ``Testing and Evaluation of Health Care Applications of Large Language Models: A Systematic Review,'' \textit{JAMA}, vol. 333, no. 4, pp. 319--328, 2025.
 \bibitem{liang2023} P. Liang et al., ``Holistic Evaluation of Language Models,'' \textit{Trans. Mach. Learn. Res.}, 2023.

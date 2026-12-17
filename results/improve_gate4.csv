@@ -1,0 +1,201 @@
+key,pubid,stratum,gold,pred,correct,baseline_correct,baseline_latency_s,text,latency_s,prompt_tokens,completion_tokens
+g4-19575104,19575104,no,no,maybe,False,False,10.204573154449463,"Answer: maybe
+Justification: The abstract states that fixation of foreign bodies in the mucosa can favor its migration, leading",7.779759883880615,157,24
+g4-25793749,25793749,maybe,maybe,maybe,True,True,9.325746059417725,"Answer: maybe
+Justification: The abstract states that the study aimed to compare two samples of gay men living with HIV",6.980431795120239,154,24
+g4-18359123,18359123,no,no,maybe,False,False,8.6815767288208,"Answer: maybe
+Justification: The abstract states that Swedish hospital mergers seem to stem from a conviction among policy makers that",6.896246433258057,133,24
+g4-24625433,24625433,no,no,no,True,True,10.400871515274048,"Answer: no
+Justification: The abstract states that there are no in vivo studies assessing noise production by HFNC.",6.565232992172241,148,24
+g4-10811329,10811329,yes,yes,maybe,False,False,11.39527416229248,"Answer: maybe
+Justification: The study aimed to assess whether 99mTc-WBC scintigraphy and",7.9905104637146,178,24
+g4-17259061,17259061,yes,yes,maybe,False,True,10.300726890563965,"Answer: maybe
+Justification: The abstract states that the hypothesis that parental restriction of R-rated movie viewing is associated",7.189876556396484,152,24
+g4-16155169,16155169,no,no,maybe,False,False,10.583805799484253,"Answer: maybe
+Justification: The abstract evaluates the differences between percutaneous ethanol injection with and without aspiration of ethanol-",6.495368480682373,160,24
+g4-27146470,27146470,maybe,maybe,maybe,True,False,9.806841850280762,"Answer: maybe
+Justification: The abstract states that findings on TB patients' treatment adherence vary across existing literature and official",6.992084264755249,138,24
+g4-11970923,11970923,yes,yes,yes,True,False,8.032854080200195,"Answer: yes
+Justification: The study investigated whether the finding of haemorrhage should prompt further investigation after convulsive episodes",7.681546449661255,140,24
+g4-12221908,12221908,yes,yes,yes,True,True,11.583370685577393,"Answer: yes
+Justification: The abstract mentions that HELLP syndrome was observed between 5 to 25",7.186986207962036,165,24
+g4-22449464,22449464,yes,yes,no,False,False,9.973289728164673,"Answer: no
+Justification: The abstract states that the relationship between selection and performance in the Royal College of General Practitioner",6.972300052642822,134,24
+g4-8111516,8111516,yes,yes,maybe,False,False,10.307531118392944,"Answer: maybe
+Justification: The study aims to determine whether volunteer family physician reports of ILI frequency usefully supplement",7.606301546096802,141,24
+g4-10966337,10966337,yes,yes,no,False,False,10.090142965316772,"Answer: no
+Justification: The abstract only describes a descriptive comparison of prospectively collected data on children admitted to the",6.7034406661987305,162,24
+g4-25982163,25982163,no,no,maybe,False,False,11.17878532409668,"Answer: maybe
+Justification: The study investigated whether the time from emergency room registration to appendectomy (ETA) would",6.5672287940979,141,24
+g4-25614468,25614468,no,no,yes,False,False,10.065192222595215,"Answer: yes
+Justification: The study aimed to prospectively compare the diagnostic performance of magnetic resonance imaging (MRI),",7.295169353485107,149,24
+g4-18435678,18435678,no,no,maybe,False,True,9.970052480697632,"Answer: maybe
+Justification: The study aimed to evaluate the incidence and clinical significance of fetal thrombocytopenia in pregnancies complicated",6.588324308395386,136,24
+g4-22042121,22042121,no,no,yes,False,False,11.85438847541809,"Answer: yes
+Justification: Thirty two animals were undergone different periods of pre-operative fasting.",6.414133310317993,167,20
+g4-27549226,27549226,yes,yes,maybe,False,False,9.1139235496521,"Answer: maybe
+Justification: The abstract questions whether training of mid- to higher level cadres in public health prepared graduates",6.554078817367554,142,24
+g4-19712912,19712912,no,no,no,True,False,15.00636911392212,"Answer: no
+Justification: The abstract states the study was ""To evaluate the effect of the 80-",7.3973329067230225,153,24
+g4-26548832,26548832,yes,yes,maybe,False,False,10.512915134429932,"Answer: maybe
+Justification: The study aimed to assess the reliability of PRO data captured via FTE-dependent compared with",7.280782461166382,170,24
+g4-9044116,9044116,no,no,no,True,True,9.711171627044678,"Answer: no
+Justification: The study aimed to develop criteria to predict the outcome of surgery, suggesting a selective approach",7.317375659942627,145,24
+g4-12790890,12790890,maybe,maybe,maybe,True,True,10.372508525848389,"Answer: maybe
+Justification: Studies on experimental models and patients with intractable epilepsy suggest that apoptosis may be involved in neuronal",7.093159437179565,136,24
+g4-17489316,17489316,maybe,maybe,maybe,True,False,10.093423128128052,"Answer: maybe
+Justification: The study aimed to determine the relationship between VEGF expression and renal vein and vena cava invasion",7.300446271896362,163,24
+g4-23506394,23506394,yes,yes,maybe,False,False,24.008466482162476,"Answer: maybe
+Justification: The abstract states that the relationship between malnutrition and arterial calcification in hemodialysis patients",6.508293151855469,141,24
+g4-19575307,19575307,no,no,no,True,True,11.278116464614868,"Answer: no
+Justification: The abstract states the study aimed to investigate the glomerular hyperfiltration due to pregnancy in women",7.392306566238403,173,24
+g4-24139705,24139705,yes,yes,maybe,False,False,12.586112260818481,"Answer: maybe
+Justification: The abstract analyzed the respective impact of the IDA function and teleconsultations on the final",7.49303936958313,169,24
+g4-23794696,23794696,no,no,maybe,False,False,9.86931562423706,"Answer: maybe
+Justification: The abstract states the study investigated the effect of the bracket-ligature combination on the",6.966800212860107,142,24
+g4-10473855,10473855,no,no,yes,False,False,11.10127854347229,"Answer: yes
+Justification: Delayed gastric emptying (DGE) is the most frequent postoperative complication after pylorus-",7.882589817047119,153,24
+g4-23568387,23568387,no,no,maybe,False,False,10.006054639816284,"Answer: maybe
+Justification: The abstract states that bicompartmental knee arthroplasty is ""presumably better",7.279216527938843,162,24
+g4-9142039,9142039,yes,yes,maybe,False,False,9.388007640838623,"Answer: maybe
+Justification: The study was designed to assess the relationship between the experience of pediatric housestaff and",7.003101348876953,159,24
+g4-27818079,27818079,yes,yes,maybe,False,False,9.915723085403442,"Answer: maybe
+Justification: The authors hypothesized that such an approach would be safe and reliable for the treatment of most",7.562507152557373,155,24
+g4-12595848,12595848,yes,yes,no,False,False,9.676153421401978,"Answer: no
+Justification: The abstract states that the study examined the association between the pattern of outpatient care and survival",7.40168309211731,138,24
+g4-18274917,18274917,no,no,no,True,True,11.77619981765747,"Answer: no
+Justification: The study investigated whether low-tone SD was a precursor of Meniere's",7.319801092147827,165,24
+g4-24434052,24434052,maybe,maybe,no,False,True,11.876545667648315,"Answer: no
+Justification: The abstract states that the study sought to establish whether awareness campaigns have affected the presenting Bres",6.490458250045776,152,24
+g4-17051586,17051586,no,no,maybe,False,False,11.677092790603638,"Answer: maybe
+Justification: The study's objective was to investigate whether first-trimester FA use protects against",7.658949136734009,141,24
+g4-26859535,26859535,no,no,maybe,False,False,10.781326055526733,"Answer: maybe
+Justification: The abstract states that the study sought to examine how updated Pap test screening guidelines may affect",7.473907232284546,151,24
+g4-10798511,10798511,no,no,no,True,True,8.389774084091187,"Answer: no
+Justification: Computed tomography (CT) plays the primary role in these abdominal evaluations, suggesting it is",7.36426043510437,161,24
+g4-20101129,20101129,maybe,maybe,maybe,True,True,11.055917263031006,"Answer: maybe
+Justification: The study examined the cost-effectiveness of prophylactic fixation to prevent contralateral hip fracture using a",7.064947843551636,142,24
+g4-12765819,12765819,yes,yes,yes,True,True,9.994295120239258,"Answer: yes
+Justification: The abstract describes a case of spinal subdural hematoma following subarachnoid hemorrhage",6.676413536071777,155,24
+g4-16678696,16678696,no,no,no,True,True,9.26541543006897,"Answer: no
+Justification: The abstract states that it is important for trainees to gain experience in preoperative decision-making",5.584140777587891,145,24
+g4-28196511,28196511,no,no,maybe,False,True,13.890236854553223,"Answer: maybe
+Justification: The abstract states that the implementation of the ""test and treat"" policy will lead to",7.300476312637329,162,24
+g4-25985014,25985014,no,no,no,True,True,10.901704549789429,"Answer: no
+Justification: The abstract states that they investigated the role of surgical ablation targeting the autonomous nervous system during",7.71361780166626,157,24
+g4-18800356,18800356,maybe,maybe,maybe,True,True,9.96308159828186,"Answer: maybe
+Justification: The study determined if patients with rheumatoid arthritis (RA) would be physically able to participate",6.465155601501465,149,24
+g4-11411430,11411430,maybe,maybe,no,False,True,9.484594583511353,"Answer: no
+Justification: The abstract only states the purpose of the study is to determine if baseline antral follicle",7.667592763900757,163,24
+g4-12153648,12153648,no,no,maybe,False,False,10.25944471359253,"Answer: maybe
+Justification: The study objective was to examine whether the birth center model of care during a woman'",7.284450531005859,151,24
+g4-14551704,14551704,yes,yes,yes,True,True,9.085089206695557,"Answer: yes
+Justification: This study describes the realization of a 2-day course model based on the experiences",6.467350482940674,133,24
+g4-22428608,22428608,yes,yes,maybe,False,True,9.486939907073975,"Answer: maybe
+Justification: The abstract states that LVH was present in 42% of hypertensive patients,",7.903119802474976,157,24
+g4-21593045,21593045,no,no,no,True,False,10.602164268493652,"Answer: no
+Justification: The abstract states that metformin co-treatment during IVF has been shown to increase pregnancy rates",8.088787078857422,155,24
+g4-16253970,16253970,no,no,maybe,False,False,9.478779077529907,"Answer: maybe
+Justification: The abstract states that controlled ovarian stimulation with IUI contains an increased risk of multiple pregnancies",7.191013336181641,158,24
+g4-22979954,22979954,yes,yes,maybe,False,False,10.977688074111938,"Answer: maybe
+Justification: The abstract describes data analysis to describe the rate of unsuccessful copper T380A",6.903896808624268,149,24
+g4-8199520,8199520,no,no,no,True,False,9.29422378540039,"Answer: no
+Justification: The abstract states the study aims to ""evaluate roles of physicians"" in relation to the",7.8957297801971436,139,24
+g4-24591144,24591144,maybe,maybe,maybe,True,False,9.67872142791748,"Answer: maybe
+Justification: The study aims to determine if elderly patients with OPSCC are receiving less treatment and to",7.668804168701172,145,24
+g4-17008699,17008699,no,no,maybe,False,True,11.506422758102417,"Answer: maybe
+Justification: The abstract states that patients were informed by a decision aid of two treatment options, but",6.8721277713775635,154,24
+g4-11570976,11570976,maybe,maybe,no,False,False,8.558156490325928,"Answer: no
+Justification: The abstract states that sulfasalazine is used in the treatment of inflammatory bowel disease,",7.982151746749878,139,24
+g4-26037986,26037986,maybe,maybe,yes,False,False,10.399749279022217,"Answer: yes
+Justification: The study aims to analyze 30-day mortality, age-related 3",7.4882495403289795,169,24
+g4-21481154,21481154,yes,yes,maybe,False,True,12.683789730072021,"Answer: maybe
+Justification: The abstract hypothesizes that the adoption of DH guidance led to an improvement in outcome in",7.516989231109619,161,24
+g4-25274085,25274085,no,no,yes,False,False,10.089153051376343,"Answer: yes
+Justification: The aim of the study was to determine whether validated susceptibility SNP scores improve the predictive ability",7.918421506881714,149,24
+g4-21558951,21558951,no,no,maybe,False,False,9.661495923995972,"Answer: maybe
+Justification: The study aimed to ascertain whether the level of intrauterine cocaine exposure is associated with early adolescent",6.782440900802612,142,24
+g4-16392897,16392897,maybe,maybe,no,False,False,9.94085955619812,"Answer: no
+Justification: The abstract states that without some form of standardized methodology between laboratories, the correlation of results",6.399159669876099,146,24
+g4-21952349,21952349,yes,yes,maybe,False,False,9.992302417755127,"Answer: maybe
+Justification: The study aimed to evaluate the protective effect of remote postischemic conditioning on myocardial lesions",7.003504753112793,147,24
+g4-22233470,22233470,no,no,no,True,False,9.109059810638428,"Answer: no
+Justification: The abstract states that universal coverage involves ensuring that health care benefits are distributed on the basis",7.179396390914917,142,24
+g4-25501465,25501465,no,no,no,True,True,12.270187616348267,"Answer: no
+Justification: The study aimed to demonstrate that the radiographic scout image does not augment VCUG interpretation or",7.259971857070923,149,24
+g4-26536001,26536001,no,no,maybe,False,False,11.869815111160278,"Answer: maybe
+Justification: The study aims to determine whether sst2a IHC has additional value compared to SRS",8.481157302856445,191,24
+g4-23379759,23379759,yes,yes,no,False,False,10.860569953918457,"Answer: no
+Justification: The abstract reports the rates of recurrent and residual cholesteatoma following primary CAT surgery",7.401563882827759,162,24
+g4-24684514,24684514,no,no,no,True,True,10.297061681747437,"Answer: no
+Justification: The abstract states the aim was to investigate the value of preoperative Hb levels to predict transfusion",6.8818511962890625,149,24
+g4-19058191,19058191,yes,yes,yes,True,False,9.19157886505127,"Answer: yes
+Justification: The study aimed to assess the relationship between physician and patient assessed QoL using the Kings",6.87490701675415,139,24
+g4-24516646,24516646,yes,yes,maybe,False,False,10.905886888504028,"Answer: maybe
+Justification: The study investigated the reliability of the technique intra- and inter-assay, as well",7.470296621322632,165,24
+g4-24995509,24995509,maybe,maybe,maybe,True,True,13.6803560256958,"Answer: maybe
+Justification: The study investigated the association between age-related macular degeneration (AMD) and the polymorphisms",6.6915998458862305,158,24
+g4-26879871,26879871,yes,yes,maybe,False,True,9.49914813041687,"Answer: maybe
+Justification: The abstract mentions investigating ethnic differences in depression rates with neighbourhood ethnic density using whole population data",7.390605688095093,139,24
+g4-19155657,19155657,maybe,maybe,maybe,True,True,10.416691064834595,"Answer: maybe
+Justification: The study evaluated heart dimensions in hypertensive patients with MetS and compared them to those without",7.3896026611328125,154,24
+g4-25691513,25691513,yes,yes,yes,True,True,8.675594568252563,"Answer: yes
+Justification: Communication disorders that impair transmitting or decoding of structural features of music (e.g.,",6.709980249404907,129,24
+g4-23860049,23860049,maybe,maybe,maybe,True,True,9.842748165130615,"Answer: maybe
+Justification: The abstract mentions that diagnostic investigations were related to pathological findings, suggesting that imaging studies were",6.469505310058594,134,24
+g4-18307476,18307476,yes,yes,no,False,True,11.35181999206543,"Answer: no
+Justification: The abstract mentions that income support policies are a promising avenue to improve population health, but",5.81672477722168,134,24
+g4-27405146,27405146,yes,yes,no,False,False,11.277144432067871,"Answer: no
+Justification: The abstract states the aim of the study was to know the prevalence of this Streptococcus in",7.365091800689697,177,24
+g4-26485091,26485091,no,no,no,True,True,12.379148721694946,"Answer: no
+Justification: The abstract states that the study aimed to estimate healthcare costs and utilization of AAPs compared",7.488879919052124,155,24
+g4-11247896,11247896,maybe,maybe,no,False,False,10.580084085464478,"Answer: no
+Justification: The abstract states that the relevance of mutation analysis for clinical management of individual patients is open",6.867250442504883,153,24
+g4-12419743,12419743,yes,yes,maybe,False,False,10.980334758758545,"Answer: maybe
+Justification: The abstract describes a randomized trial comparing mitoxantrone monotherapy to a combination chemotherapy",8.177578926086426,165,24
+g4-15208005,15208005,yes,yes,no,False,True,9.575367450714111,"Answer: no
+Justification: The abstract states that low intakes or blood levels of EPA + DHA are independently associated with",7.904298543930054,160,24
+g4-12920330,12920330,maybe,maybe,maybe,True,False,10.283273935317993,"Answer: maybe
+Justification: The abstract states that it is unclear whether somatic complaints may heighten the risk for the subsequent",7.194223880767822,133,24
+g4-26399179,26399179,yes,yes,no,False,False,7.37871241569519,"Answer: no
+Justification: The abstract reports cases of metastasis but does not mention screening for coexisting masses.",7.27973484992981,146,23
+g4-23177368,23177368,no,no,maybe,False,True,9.11438775062561,"Answer: maybe
+Justification: The abstract states that concerns persist regarding the potential impact of immediate breast reconstruction on chemotherapy delivery",5.874202251434326,126,24
+g4-15962678,15962678,yes,yes,no,False,False,9.935048580169678,"Answer: no
+Justification: The study was designed to determine and compare the usefulness of preloading colloids to see",7.175334453582764,155,24
+g4-22954812,22954812,maybe,maybe,maybe,True,True,9.896636009216309,"Answer: maybe
+Justification: The abstract indicates that the prevalence of bipolar disorder in patients with an acute major depressive episode",6.675156831741333,141,24
+g4-19351635,19351635,maybe,maybe,maybe,True,True,9.603800535202026,"Answer: maybe
+Justification: The abstract states that it is important to identify how stroke care is developed for older patients",6.1876749992370605,128,24
+g4-21712147,21712147,no,no,maybe,False,False,10.182230472564697,"Answer: maybe
+Justification: The abstract states that combining various antiretroviral agents into one single dosage form is a",7.469356298446655,157,24
+g4-27928673,27928673,yes,yes,maybe,False,False,9.976793050765991,"Answer: maybe
+Justification: Previous studies have shown elevated C-section rates after assisted reproductive technology (ART), but",7.3986217975616455,134,24
+g4-9347843,9347843,no,no,maybe,False,False,10.593668937683105,"Answer: maybe
+Justification: The study aimed to determine whether the presence of an abscess, phlegmon, or recurrent",7.8111748695373535,174,24
+g4-27050505,27050505,yes,yes,maybe,False,False,12.952659130096436,"Answer: maybe
+Justification: The study aimed to explore genetic polymorphism in the ACE-1 gene as a risk factor",8.209378242492676,150,24
+g4-16772913,16772913,yes,yes,no,False,False,10.895428895950317,"Answer: no
+Justification: The abstract compares Poly Implant Prosthesis prefilled textured saline breast implants with a control group",8.221049308776855,167,24
+g4-28407529,28407529,no,no,maybe,False,False,35.37858200073242,"Answer: maybe
+Justification: The abstract states that the patient outcome after resection of colorectal liver metastases following second-line",7.880918741226196,160,24
+g4-26818046,26818046,yes,yes,maybe,False,True,11.25937271118164,"Answer: maybe
+Justification: The abstract examines the clinical effect (efficacy and tolerability) of high doses of z",7.606698036193848,168,24
+g4-25150098,25150098,yes,yes,maybe,False,False,12.865970373153687,"Answer: maybe
+Justification: The study examined whether CIMT differed significantly among individuals with distinct cardiovascular phenotypes and correlated significantly",6.296165227890015,143,24
+g4-18568239,18568239,yes,yes,maybe,False,False,10.067869424819946,"Answer: maybe
+Justification: The study was designed to evaluate the influence of the urologist's experience on the",7.467303514480591,160,24
+g4-23810330,23810330,yes,yes,maybe,False,False,10.55277967453003,"Answer: maybe
+Justification: The study was designed to compare the urogenital and anorectal functional outcome of T",7.387501955032349,160,24
+g4-18403944,18403944,maybe,maybe,maybe,True,True,9.805392742156982,"Answer: maybe
+Justification: The study aimed to investigate whether CD patients are capable of developing tolerance to gluten.",7.169800281524658,157,23
+g4-8200238,8200238,no,no,no,True,True,9.467609882354736,"Answer: no
+Justification: The study was designed to evaluate whether early postoperative feeding is possible after laparotomy and colorectal",6.788107872009277,152,24
+g4-12070552,12070552,no,no,no,True,True,12.708507776260376,"Answer: no
+Justification: The abstract mentions that the study audited topics including indication for surge, but it does not",6.763415336608887,154,24
+g4-15919266,15919266,no,no,maybe,False,True,9.497190237045288,"Answer: maybe
+Justification: The report aimed to determine whether or not patients with Masaoka stage III thymoma benefit",5.905377388000488,136,24
+g4-19923859,19923859,yes,yes,no,False,False,9.864607572555542,"Answer: no
+Justification: The abstract states that the study was designed to investigate the possible role of T cells in",7.1262688636779785,166,24
+g4-24340838,24340838,yes,yes,no,False,False,12.506115674972534,"Answer: no
+Justification: The abstract investigates the long-term follow-up of athletes with ventricular arrhythmias during an",7.48479962348938,144,24

@@ -60,6 +60,26 @@ Experiment design: 500 stratified samples (yes 200 / no 200 / maybe 100,
 The judge is the same model with a rubric prompt — a stated limitation
 (self-judging); calibration is against dataset gold labels.
 
+## Improvement experiment (paper §5.3)
+
+Pre-registered before/after tests per gate (`configs/improvement.yaml`,
+fixed before running; paired items, exact McNemar, nulls reported):
+
+```bash
+.venv/bin/python -m src.run_improvement        # checkpointed, resumable
+.venv/bin/python -m src.improvement_metrics    # -> results/improvement_summary.json
+.venv/bin/python -m src.improvement_figures    # -> figures/fig7_*
+```
+
+Headline results (public study only): Gate 2 grounding cut probe
+fabrication 89% -> 2% with small normal-accuracy cost; Gate 4 cheaper
+configuration cut latency 34% at statistically unchanged accuracy;
+Gate 1 targeted prompt fix raised aggregate accuracy but collapsed the
+`maybe` stratum (blocked by per-stratum floors); Gate 3 judge without
+reference label was unusable (kappa 0) and correctly rejected by
+calibration; Gate 5 refreshed-set estimate error +0.03pp vs stale
++0.55pp (simulation).
+
 ## Paper
 
 `paper/main.tex` is IEEEtran two-column (conference). Build:
@@ -73,7 +93,7 @@ cd paper && pdflatex main.tex && pdflatex main.tex
 - `src/` — data sampling, model wrapper, scoring, experiment runner, metrics, figures
 - `configs/config.yaml` — seed, pinned model/dataset revisions, quotas
 - `results/` — raw JSONL records, CSVs, `summary.json`, `manifest.json`
-- `figures/` — six IEEE-column-width figures (PDF + PNG)
+- `figures/` — IEEE figures (PDF + PNG), incl. fig7 before/after per gate
 - `paper/` — LaTeX source and built PDF
 
 ## License

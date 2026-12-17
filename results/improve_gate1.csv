@@ -1,0 +1,481 @@
+key,pubid,stratum,gold,pred,correct,baseline_pred,baseline_correct,text,latency_s,prompt_tokens,completion_tokens
+g1-23719685,23719685,no,no,no,True,no,True,"Answer: no
+Justification: The median survival times for both treatment groups were not statistically significantly different across the overall patient",33.804543018341064,1039,24
+g1-17403428,17403428,no,no,maybe,False,maybe,False,"Answer: maybe
+Justification: The study compared X-chromosome inactivation patterns across five groups, including those with recurrent spontaneous",10.820312976837158,874,24
+g1-26399179,26399179,yes,yes,no,False,no,False,"Answer: no
+Justification: The abstract reports on three cases illustrating that it is not unusual for a primary eyelid tumour",7.662806987762451,763,24
+g1-25371231,25371231,maybe,maybe,yes,False,maybe,True,"Answer: yes
+Justification: In the majority of patients (18/23), a distinct vitamin D3",10.287216663360596,835,24
+g1-16392897,16392897,maybe,maybe,yes,False,yes,False,"Answer: yes
+Justification: The Spearman rank correlation analysis for the 22 BCRABL-positive paired results showed",10.984751462936401,885,24
+g1-27884344,27884344,yes,yes,no,False,no,False,"Answer: no
+Justification: The statistical analyses assessed the relationship between the number of directional instructions and participants' perceptions self",9.590465784072876,822,24
+g1-19578820,19578820,maybe,maybe,no,False,maybe,True,"Answer: no
+Justification: The study evaluated the frequency that opioid dependence and MMT documentation were missing in medical records",8.611901760101318,829,24
+g1-8017535,8017535,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: Adjusted for age, sex, and race/ethnicity, odds ratios for each of",10.763087034225464,855,24
+g1-18274917,18274917,no,no,no,True,no,True,"Answer: no
+Justification: No difference in the rate of progress from SD to Meniere's disease was",13.081810235977173,899,24
+g1-21739621,21739621,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The abstract states that BMI change over 15 years was a significant predictor of knee",23.81826615333557,1066,24
+g1-24191126,24191126,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: A marked difference in CA72-4 values was observed between women with ovarian cancer",9.88458514213562,860,24
+g1-22154448,22154448,no,no,no,True,no,True,"Answer: no
+Justification: No spinal haematoma, meningitis or epidural abscess were noted in the patients treated with",11.766770601272583,905,24
+g1-9003088,9003088,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The study demonstrated the localization of estrogen and progesterone receptors in the anal canal tissues, which",10.08393144607544,866,24
+g1-11943048,11943048,yes,yes,yes,True,maybe,False,"Answer: yes
+Justification: The study examined the analgesic management of daily pain in residents enrolled and not enrolled in Medicare",11.602542877197266,891,24
+g1-18800356,18800356,maybe,maybe,yes,False,maybe,True,"Answer: yes
+Justification: The study determined that 77% of patients passed the reach test and 6",10.81395149230957,873,24
+g1-18284441,18284441,maybe,maybe,yes,False,maybe,True,"Answer: yes
+Justification: The study found that the greatest number of c-kit positivity and higher intensity of staining",10.87802004814148,878,24
+g1-26556589,26556589,no,no,no,True,maybe,False,"Answer: no
+Justification: The study found no differences in Achilles tendon load-response between participants with T1DM",13.06856083869934,954,24
+g1-19156007,19156007,yes,yes,yes,True,maybe,False,"Answer: yes
+Justification: Unidimensionality was demonstrated confirming the construct validity of the PHQ-9 and there",11.37245488166809,920,24
+g1-11570976,11570976,maybe,maybe,no,False,no,False,"Answer: no
+Justification: The abstract mentions sulfasalazine is used in the treatment of inflammatory bowel disease and several",7.8095221519470215,783,24
+g1-25571931,25571931,maybe,maybe,no,False,no,False,"Answer: no
+Justification: Among 367 elderly adults, only 14% correctly endorsed intention to",11.202428579330444,852,24
+g1-24336869,24336869,maybe,maybe,yes,False,maybe,True,"Answer: yes
+Justification: The study analyzed spatiotemporal clusters of police and emergency calls for service using hotspots methodology",11.184111833572388,859,24
+g1-21914194,21914194,maybe,maybe,no,False,no,False,"Answer: no
+Justification: The study aimed to produce a national consensus list of the most important factors for each country",10.099950790405273,847,24
+g1-8738894,8738894,no,no,yes,False,maybe,False,"Answer: yes
+Justification: A slightly elevated risk for diabetes mellitus was found among the glassworks employees, especially in",10.460989713668823,867,24
+g1-15112004,15112004,no,no,maybe,False,maybe,False,"Answer: maybe
+Justification: The study explored the suitability of the recommendations in a specific context by comparing different milk options",10.87815546989441,854,24
+g1-17562682,17562682,maybe,maybe,no,False,no,False,"Answer: no
+Justification: The abstract states that the importance of PVL in the pathogenesis of primary bacteraemia",14.6139075756073,917,24
+g1-21569408,21569408,no,no,yes,False,yes,False,"Answer: yes
+Justification: The study reveals concentrations of high standardized mortality ratios (SMR) and deprivation (hot",9.756109952926636,817,24
+g1-25007420,25007420,maybe,maybe,no,False,maybe,True,"Answer: no
+Justification: No differences were found between the groups across the province in rates of diagnosed mood disorders.",10.201209306716919,879,24
+g1-15670262,15670262,yes,yes,maybe,False,maybe,False,"Answer: maybe
+Justification: The abstract states that gastrointestinal symptoms were significantly different between the two groups but does not",10.375653743743896,863,24
+g1-10577397,10577397,yes,yes,no,False,no,False,"Answer: no
+Justification: The study determined whether exogenous epinephrine was necessary during SAPO by comparing the rate of return",10.667659044265747,835,24
+g1-26606599,26606599,maybe,maybe,no,False,no,False,"Answer: no
+Justification: The abstract states that none of the injury severity surrogates were significantly associated with the development",12.609314680099487,957,24
+g1-17062234,17062234,no,no,no,True,no,True,"Answer: no
+Justification: The death rate of patients treated by endoaortic occlusion was significantly higher compared with all",11.062528848648071,881,24
+g1-19351635,19351635,maybe,maybe,no,False,maybe,True,"Answer: no
+Justification: The abstract compares older and younger patients referred to a neurovascular clinic but does not state",10.788796663284302,890,24
+g1-20813740,20813740,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: Cytoplasmic overexpression of $\beta$-catenin was seen in 66% of cases",9.282451868057251,771,24
+g1-14551704,14551704,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: This study describes the realization of a 2-day course model based on the experiences",9.899590253829956,832,24
+g1-25891436,25891436,yes,yes,no,False,no,False,"Answer: no
+Justification: The abstract states that whether the serum TB could be a biomarker to differentiate cardioembolic",10.96519660949707,889,24
+g1-23621776,23621776,no,no,no,True,no,True,"Answer: no
+Justification: The abstract states that having a prior unintended pregnancy was associated with higher odds of expressing desire",9.583618879318237,847,24
+g1-19925761,19925761,no,no,no,True,no,True,"Answer: no
+Justification: The study compared patients undergoing ureteroscopy with and without ureteral meatus dilatation,",9.797029972076416,864,24
+g1-17054994,17054994,no,no,no,True,no,True,"Answer: no
+Justification: There were no differences between patients who had FS analysis and those who did not with regard",11.407889604568481,881,24
+g1-25982163,25982163,no,no,yes,False,maybe,False,"Answer: yes
+Justification: Multivariate analysis performed in the study searched for predictors, including ETA, of outcomes for the",10.279952049255371,876,24
+g1-26037986,26037986,maybe,maybe,yes,False,yes,False,"Answer: yes
+Justification: The study analyzed 30-day and 1-year mortality following emergency lapar",12.609733581542969,946,24
+g1-12963175,12963175,yes,yes,no,False,no,False,"Answer: no
+Justification: The progression rate of aortic valve obstruction was found to be dependent on the degree of val",10.073700189590454,862,24
+g1-24958650,24958650,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: MPV values in patients with PID were lower than those in the control group, and",9.963534593582153,860,24
+g1-18708308,18708308,no,no,no,True,maybe,False,"Answer: no
+Justification: The abstract does not provide evidence that mailing a summary of current evidence changed surgeons' practice",10.500774621963501,852,24
+g1-20736887,20736887,no,no,no,True,maybe,False,"Answer: no
+Justification: The abstract does not provide information on the effectiveness of decompressive surgery for spinal cord sar",10.581833600997925,866,24
+g1-18568290,18568290,maybe,maybe,yes,False,yes,False,"Answer: yes
+Justification: The study examined the possible role of intradialytic changes of ET-1 in the",10.632073402404785,874,24
+g1-22348433,22348433,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: A significant increase in skin blood flow was detected in Group II with partial expander deflation",11.585765600204468,838,24
+g1-10811329,10811329,yes,yes,yes,True,maybe,False,"Answer: yes
+Justification: The study assessed whether 99mTc-WBC scintigraphy and UGI",12.111062288284302,930,24
+g1-22979954,22979954,yes,yes,yes,True,no,False,"Answer: yes
+Justification: The data analysis described the rate of unsuccessful copper T380A IUD insertions",10.480553388595581,875,24
+g1-18801797,18801797,no,no,yes,False,yes,False,"Answer: yes
+Justification: The study examined whether household and food shopping environmental factors were associated with fruit and vegetable intakes",11.176689863204956,843,24
+g1-17914515,17914515,yes,yes,maybe,False,maybe,False,"Answer: maybe
+Justification: The abstract compares the results of suturing the nasal septum with nasal packing, noting different",11.493140935897827,900,24
+g1-23283159,23283159,yes,yes,yes,True,maybe,False,"Answer: yes
+Justification: The study investigated the effect of obesity at the start of adolescence on the prevalence of chest",11.577479124069214,928,24
+g1-17621202,17621202,maybe,maybe,yes,False,maybe,True,"Answer: yes
+Justification: A postoperative infection developed in 4 patients in the shaved group compared to 1 patient",10.520721197128296,855,24
+g1-23810330,23810330,yes,yes,no,False,no,False,"Answer: no
+Justification: The study found that newly developed urinary dysfunction after surgery was reported by 1 of",12.579287052154541,878,24
+g1-12070552,12070552,no,no,no,True,no,True,"Answer: no
+Justification: Postoperative antibiotics had no role in pain control, postoperative fever, secondary hemorrhage or reduction",10.188998699188232,867,24
+g1-22668712,22668712,no,no,no,True,no,True,"Answer: no
+Justification: Imaging by static and dynamic high-resolution ultrasound demonstrated considerably lower sensitivity when compared with magnetic",8.886112451553345,819,24
+g1-23252468,23252468,no,no,no,True,no,True,"Answer: no
+Justification: The abstract states that prior studies have produced largely mixed findings regarding whether chronic pain patients selectively",9.47222352027893,860,24
+g1-21689015,21689015,yes,yes,no,False,no,False,"Answer: no
+Justification: The abstract describes a study comparing a treatment condition with a therapy dog to a control condition",9.495862245559692,839,24
+g1-27909738,27909738,no,no,no,True,maybe,False,"Answer: no
+Justification: The abstract states that ""PB-CTV target motion (performed for both SUP-CTV",11.791638135910034,923,24
+g1-28127977,28127977,no,no,no,True,no,True,"Answer: no
+Justification: The analysis of serum leptin values did not show any association with the overall prognosis.",11.209661960601807,888,24
+g1-11053064,11053064,no,no,yes,False,maybe,False,"Answer: yes
+Justification: The abstract reports that 9 out of 74 patients with primary Sjögren",11.491288423538208,926,24
+g1-23870157,23870157,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The study determined whether precursor events were associated with a composite endpoint of major adverse cardiac events",10.035527467727661,843,24
+g1-25887165,25887165,yes,yes,no,False,yes,True,"Answer: no
+Justification: The sensation recovered gradually during the follow-up period, indicating it did not fully return",10.59234881401062,894,24
+g1-26163474,26163474,yes,yes,no,False,maybe,False,"Answer: no
+Justification: The abstract describes an observational study investigating whether sublingual varices are related to the presence",9.480106830596924,858,24
+g1-22427593,22427593,maybe,maybe,yes,False,no,False,"Answer: yes
+Justification: Normally sighted and visually impaired pedestrians were found to be accurate and reliable in their street crossing",9.690958976745605,856,24
+g1-20971618,20971618,maybe,maybe,yes,False,maybe,True,"Answer: yes
+Justification: Multiple logistic regression analysis revealed that the odds of having a history of IC were 1",11.504089832305908,901,24
+g1-21550158,21550158,yes,yes,yes,True,maybe,False,"Answer: yes
+Justification: The study assessed the effect of PRP gel on socket healing, which was evaluated radiographically",11.67589282989502,850,24
+g1-17179167,17179167,maybe,maybe,maybe,True,maybe,True,"Answer: maybe
+Justification: Several studies have investigated human papillomavirus (HPV) as a risk factor for the",12.125701427459717,878,24
+g1-20338971,20338971,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The study found that halitosis level was lower at the end of 3 months",13.678887605667114,941,24
+g1-19058191,19058191,yes,yes,yes,True,maybe,False,"Answer: yes
+Justification: The study assessed the concordance between patient and physician assessment for individual questions using weighted kappa analysis",11.002147674560547,839,24
+g1-12095973,12095973,no,no,yes,False,yes,False,"Answer: yes
+Justification: The abstract indicates that preoperative chemoradiation (CRT) was advocated to reduce local recurrence",11.38619613647461,906,24
+g1-23860049,23860049,maybe,maybe,no,False,maybe,True,"Answer: no
+Justification: The abstract indicates that 82.4% of appendectomies were performed",10.397651195526123,878,24
+g1-16465002,16465002,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The study found a correlation coefficient of 0.81 between end-tidal and",12.971799612045288,974,24
+g1-27991408,27991408,no,no,no,True,maybe,False,"Answer: no
+Justification: The study aimed to assess which thigh muscle groups are preferentially inflamed in DM and PM,",10.571924209594727,885,24
+g1-16968876,16968876,maybe,maybe,no,False,no,False,"Answer: no
+Justification: The final multivariate Cox regression model retained four parameters as independent prognostic factors for survival, and",12.977640628814697,985,24
+g1-22186742,22186742,no,no,no,True,no,True,"Answer: no
+Justification: There were no significant differences in patients' characteristics or survival between those with or without colon",11.298092365264893,902,24
+g1-24160268,24160268,maybe,maybe,no,False,no,False,"Answer: no
+Justification: The abstract focuses on Jordanian men's perspectives on women's breast cancer and their",11.666476964950562,866,24
+g1-27184293,27184293,maybe,maybe,yes,False,maybe,True,"Answer: yes
+Justification: The study aimed to determine the microbial contamination rates and evaluate the success of hematopoietic cell transplantation",10.98496389389038,878,24
+g1-23076787,23076787,no,no,no,True,no,True,"Answer: no
+Justification: The abstract states that the 2009 excise tax increase did not translate into",10.169811725616455,821,24
+g1-22428608,22428608,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: Analysis of the receiver operating characteristic curves identified 60 ms as the optimal cut-",10.673832654953003,888,24
+g1-18847643,18847643,no,no,no,True,no,True,"Answer: no
+Justification: Twenty-four patients (21%) had at least 1 anticoagulation complication.",9.993259906768799,842,24
+g1-19711462,19711462,maybe,maybe,maybe,True,maybe,True,"Answer: maybe
+Justification: The abstract indicates that Web-based systems play a major role in guiding oncology treatment,",9.47821593284607,842,24
+g1-22867778,22867778,maybe,maybe,yes,False,maybe,True,"Answer: yes
+Justification: The study investigated whether the public valued safety-related health care improvements more highly than the",9.59548044204712,838,24
+g1-20011163,20011163,yes,yes,no,False,no,False,"Answer: no
+Justification: The abstract states that surgical treatment of diabetes is evolving from complex pancreatic and islets transplantation surgery",10.090002536773682,854,24
+g1-26215326,26215326,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: Recurrent preterm birth occurred at significantly different rates depending on the clinical presentation of the prior",12.656660556793213,913,24
+g1-26548832,26548832,yes,yes,maybe,False,maybe,False,"Answer: maybe
+Justification: The abstract describes a study comparing PRO data captured via FTE-dependent phone interviews versus non",11.67479681968689,886,24
+g1-9100537,9100537,no,no,yes,False,yes,False,"Answer: yes
+Justification: The study found that a swirling pattern of epithelial cells was significantly different between PBD and",10.385663270950317,863,24
+g1-25752912,25752912,no,no,no,True,no,True,"Answer: no
+Justification: The probability of PND and TOPFA were not statistically different between ART-conceived",12.30565333366394,899,24
+g1-9140335,9140335,maybe,maybe,no,False,maybe,True,"Answer: no
+Justification: The abstract states that adults drinking fluoridated water for half or more of their lives had",10.59507942199707,850,24
+g1-27040842,27040842,no,no,no,True,no,True,"Answer: no
+Justification: The dimensions of bony and mucosal components of the middle turbinate on concave and convex sides",9.722207307815552,815,24
+g1-25735444,25735444,maybe,maybe,no,False,no,False,"Answer: no
+Justification: The abstract correlates the use of preoperative chemoradiotherapy and resection type with CRM status and",11.87406873703003,870,24
+g1-24947183,24947183,yes,yes,no,False,yes,True,"Answer: no
+Justification: Fusion levels changed in 33 (94.2%), 33 (",12.597216844558716,931,24
+g1-27131771,27131771,yes,yes,no,False,yes,True,"Answer: no
+Justification: There existed no significant difference in echocardiographic parameters between before and after device implantation.",10.309584140777588,869,23
+g1-10808977,10808977,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: Compared to usual care alone, telephone counseling promoted a significantly higher proportion of women having mamm",9.888117551803589,852,24
+g1-18222909,18222909,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The hypothesis was tested that pectin content and methylation degree participate in regulation of cell wall mechanical",10.466057538986206,869,24
+g1-19643525,19643525,no,no,no,True,yes,False,"Answer: no
+Justification: pH measurement from microscopy slides after the addition of saline causes systematic increases of pH leading to",10.665823459625244,847,24
+g1-23025584,23025584,no,no,yes,False,maybe,False,"Answer: yes
+Justification: The study tested whether the tendency to imitate other people's drinking was related to participants",10.16670536994934,843,24
+g1-20337874,20337874,no,no,no,True,no,True,"Answer: no
+Justification: The abstract indicates that a significantly greater proportion of infants with a delayed diagnosis presented with obstructive",12.37774395942688,902,24
+g1-23002947,23002947,no,no,no,True,no,True,"Answer: no
+Justification: After multivariate analysis correcting for selection bias, no difference in survival was found between the two",11.18985891342163,906,24
+g1-11970923,11970923,yes,yes,no,False,no,False,"Answer: no
+Justification: The abstract states that a thorough investigation uncovered no other reason for the finding of unilateral retinal",9.223693132400513,801,24
+g1-21346501,21346501,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The study correlated each student's average year 2 case score with the student'",10.772406101226807,881,24
+g1-23735520,23735520,yes,yes,yes,True,maybe,False,"Answer: yes
+Justification: All 5 patients with activation of a significant blood oxygen level dependent signal, who were",11.690072059631348,883,24
+g1-16991071,16991071,yes,yes,yes,True,maybe,False,"Answer: yes
+Justification: The retrospective study found significantly more patients working in agriculture and forestry and the building industry compared",9.734264612197876,818,24
+g1-21214884,21214884,no,no,no,True,no,True,"Answer: no
+Justification: Of the 32 studied human milk specimens, no 'high-risk' HPV",7.931339263916016,772,24
+g1-18041059,18041059,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The abstract states that the absolute difference (AD) of the primary endpoint (CVAE",13.203984498977661,922,24
+g1-14599616,14599616,maybe,maybe,yes,False,maybe,True,"Answer: yes
+Justification: The study demonstrated high sensitivity for detecting lymphedema using circumference changes as a criterion",10.98182725906372,857,24
+g1-18926458,18926458,no,no,yes,False,yes,False,"Answer: yes
+Justification: The abstract states that it has been proposed that being an octogenarian places patients in",11.202392339706421,868,24
+g1-12765819,12765819,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The abstract describes a case of spinal subdural hematoma following subarachnoid hemorrhage",10.131576776504517,856,24
+g1-17595200,17595200,no,no,no,True,maybe,False,"Answer: no
+Justification: The abstract compares the strength of association between maternal and paternal BMI with offspring BMI but does",9.719730138778687,840,24
+g1-17279467,17279467,maybe,maybe,no,False,no,False,"Answer: no
+Justification: The abstract states that the BMD at both sites decreased precipitously within 24 months",11.486658096313477,882,24
+g1-26418441,26418441,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The study aimed to determine whether prediction of colonoscopy surveillance intervals based on real-time",10.670909881591797,857,24
+g1-21726930,21726930,yes,yes,yes,True,maybe,False,"Answer: yes
+Justification: The primary objective of the study was to find out if endometrial polyp formation is associated with",10.978959321975708,854,24
+g1-16414216,16414216,no,no,no,True,no,True,"Answer: no
+Justification: Endometrial polyps from pre- and post-menopausal women had significant differences in",10.98052430152893,852,24
+g1-24153338,24153338,yes,yes,no,False,maybe,False,"Answer: no
+Justification: The abstract compares cases aged 80 or older who received definitive treatment with controls who",12.575116395950317,895,24
+g1-17008699,17008699,no,no,no,True,no,True,"Answer: no
+Justification: The majority of patients (75%) chose the lower radiation dose, despite the higher",10.17721676826477,880,24
+g1-12690589,12690589,yes,yes,no,False,no,False,"Answer: no
+Justification: Fatigue indices did not differ significantly between younger and older subjects, thus not showing a correlation",10.090367078781128,847,24
+g1-15381614,15381614,maybe,maybe,no,False,no,False,"Answer: no
+Justification: The abstract states that there was no statistically significant difference in the age or sex distribution between",13.369846105575562,909,24
+g1-18319270,18319270,no,no,no,True,maybe,False,"Answer: no
+Justification: The abstract compares the incidence of confined placental mosaicism (CPM) between IVF/IC",12.876202583312988,909,24
+g1-11380492,11380492,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The study aimed to determine if there are factors which will predict the outcome of transsp",13.677475214004517,872,24
+g1-25636371,25636371,maybe,maybe,yes,False,yes,False,"Answer: yes
+Justification: Recent evidence suggests that discontinuing NA therapy may be feasible in selected patients.",11.868775606155396,898,22
+g1-15475728,15475728,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: An inverse trend in risk was observed when alcohol was consumed during meals only (for $\",12.190526247024536,912,24
+g1-12419743,12419743,yes,yes,no,False,maybe,False,"Answer: no
+Justification: The abstract compares the benefit of mitoxantrone alone versus combination chemotherapy, but does",13.853868007659912,907,24
+g1-18251357,18251357,yes,yes,yes,True,maybe,False,"Answer: yes
+Justification: The abstract states that the presence of 1 or more clinical indicators was significantly associated with",13.58948802947998,868,24
+g1-22449464,22449464,yes,yes,no,False,no,False,"Answer: no
+Justification: The abstract states that the relationship between selection and performance in the MRCGP examinations has yet",10.86588168144226,840,24
+g1-15954832,15954832,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The abstract illustrates the retrospective results of an initial experience of miniTAPP repair of groin",11.601616144180298,881,24
+g1-22813804,22813804,no,no,yes,False,yes,False,"Answer: yes
+Justification: The obese children were older than nonobese children, had a higher injury severity score",11.257749080657959,886,24
+g1-19299238,19299238,yes,yes,no,False,no,False,"Answer: no
+Justification: The abstract investigates the correlation between musculoskeletal symptoms and bone fractures with factors like bone mineral density",11.78866195678711,882,24
+g1-25274085,25274085,no,no,yes,False,yes,False,"Answer: yes
+Justification: The aim of the study was to determine whether validated susceptibility SNP scores improve the predictive ability",10.288553476333618,844,24
+g1-20736672,20736672,maybe,maybe,yes,False,yes,False,"Answer: yes
+Justification: Intervention students outscored controls in patient satisfaction in all studies.",9.76690673828125,859,19
+g1-20101129,20101129,maybe,maybe,no,False,maybe,True,"Answer: no
+Justification: The abstract evaluates the cost and QALYs for prophylactic fixation compared to other interventions but",11.594592332839966,842,24
+g1-27643961,27643961,no,no,yes,False,yes,False,"Answer: yes
+Justification: The abstract states that those in the comorbid MD/AUD group had significantly higher rates of",12.202430725097656,892,24
+g1-12836106,12836106,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: Statistical analysis revealed that WBC was correlated positively with ISS, but negatively with GCS and",9.608567476272583,839,24
+g1-1571683,1571683,maybe,maybe,yes,False,yes,False,"Answer: yes
+Justification: The study found that only 16 out of 40 respondents were aware of",9.804935693740845,840,24
+g1-11555508,11555508,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The hypothesis was that ICSs reverse the effect of airway inflammation on the perception of dys",13.718931674957275,877,24
+g1-26485091,26485091,no,no,no,True,no,True,"Answer: no
+Justification: The abstract describes an observational study estimating the difference in mean expenditures and number of hospitalizations",11.398916006088257,874,24
+g1-16827975,16827975,no,no,no,True,maybe,False,"Answer: no
+Justification: The abstract states that the objective of the study was to analyze prognostic factors related to survival",11.394402265548706,863,24
+g1-17691856,17691856,maybe,maybe,maybe,True,maybe,True,"Answer: maybe
+Justification: The abstract states the objective was to compare the views of midwives in rural and urban settings",10.071834802627563,842,24
+g1-17593459,17593459,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The study analyzed the contribution of DBE for diagnosis, identifying sources of bleeding and achieving diagnosis",12.573099136352539,910,24
+g1-17076091,17076091,maybe,maybe,yes,False,maybe,True,"Answer: yes
+Justification: Overall, individuals with OSA had increased VO2max when compared to the normalized US Air",8.900856733322144,836,24
+g1-14992556,14992556,maybe,maybe,yes,False,yes,False,"Answer: yes
+Justification: Data obtained by leaving out meals agreed best with manually corrected data, suggesting simplification of pH",12.6775541305542,878,24
+g1-17489316,17489316,maybe,maybe,yes,False,yes,False,"Answer: yes
+Justification: On multivariate analysis, VEGF expression was identified as an independent predictive factor of survival in p",10.504920721054077,853,24
+g1-10757151,10757151,no,no,no,True,no,True,"Answer: no
+Justification: The abstract compares intraischemic preconditioning (IIP) and ramp ischemia (RI",12.583904266357422,939,24
+g1-20674150,20674150,yes,yes,no,False,no,False,"Answer: no
+Justification: The abstract describes a study to validate the recently released TNM staging system, not to",12.562835693359375,973,24
+g1-24433626,24433626,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: Medicare Part A beneficiaries had more chronic conditions on average in 2010 than",10.382837533950806,889,24
+g1-12769830,12769830,no,no,no,True,no,True,"Answer: no
+Justification: Multivariate analysis showed no major prognostic effect of tumor depth when grade and size were taken into",9.782077550888062,854,24
+g1-16418930,16418930,no,no,maybe,False,maybe,False,"Answer: maybe
+Justification: The abstract compares visual acuity measured with the Snellen E and the Landolt C,",10.79592514038086,880,24
+g1-17306983,17306983,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The retrospective study investigated the performance of size-reducing ascending aortoplasty with external reinforcement in",11.568763017654419,888,24
+g1-11438275,11438275,no,no,no,True,no,True,"Answer: no
+Justification: There was no demonstrable pressure gradient between the hepatic and central venous levels in any of the",8.171609878540039,812,24
+g1-19520213,19520213,no,no,no,True,no,True,"Answer: no
+Justification: Seventy-three percent of respondents would never consider providing expert evidence, even if given adequate",11.429925441741943,854,24
+g1-17598882,17598882,yes,yes,yes,True,maybe,False,"Answer: yes
+Justification: The study found that the 5-year survival proportion among daughters whose mothers died within",10.006665706634521,878,24
+g1-12221908,12221908,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The study analyzed patients with HELLP syndrome in the ICU and evaluated related abnormal hemat",10.483296632766724,887,24
+g1-9569972,9569972,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The prognostic value of the S + G2/M fraction was found to be statistically",10.60280990600586,858,24
+g1-24684514,24684514,no,no,no,True,no,True,"Answer: no
+Justification: The study found that the risk of transfusion was associated with poorer performance status, suggesting that",9.432121276855469,862,24
+g1-19401574,19401574,yes,yes,no,False,no,False,"Answer: no
+Justification: The abstract does not provide a comparison between the diagnostic accuracy of steady-state versus first",11.317010879516602,875,24
+g1-23228527,23228527,no,no,maybe,False,maybe,False,"Answer: maybe
+Justification: The study explored the influence of music on stress in mechanically ventilated patients by comparing patient-",10.466646432876587,879,24
+g1-15137012,15137012,no,no,no,True,maybe,False,"Answer: no
+Justification: The abstract indicates that 17 out of 34 children underwent detorsion with",10.884714603424072,883,24
+g1-25079920,25079920,maybe,maybe,yes,False,maybe,True,"Answer: yes
+Justification: The study aimed to determine if parents could recall and understand the information they received about their",11.12895393371582,868,24
+g1-21172844,21172844,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The study identified different patterns of atrophy across the FTLD-TDP types,",11.488973379135132,902,24
+g1-20537205,20537205,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The halofantrine therapeutic dose group showed loss and distortion of inner hair cells and",9.494967460632324,839,24
+g1-14713788,14713788,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: RP year was a predictor of outcome on preoperative analysis (p = 0.0",10.86560606956482,868,24
+g1-18928979,18928979,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The study developed an index score based on myometrial electrical activity that could predict preterm",11.57021975517273,881,24
+g1-18378554,18378554,no,no,no,True,maybe,False,"Answer: no
+Justification: The study found that while most participants wandered, all showed PNA behaviors, and wandering",10.299527883529663,897,24
+g1-27338535,27338535,no,no,no,True,maybe,False,"Answer: no
+Justification: The abstract states that the aim was to determine which model best predicts the rate of SSO",10.597110033035278,864,24
+g1-26859535,26859535,no,no,no,True,maybe,False,"Answer: no
+Justification: The abstract compares patients with invasive cervical cancer based on prior screening history and age groups but",10.591710329055786,878,24
+g1-22902073,22902073,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The abstract found that knowledge of ultrasound-obtained estimated fetal weight (US-EFW",10.881239175796509,894,24
+g1-18243752,18243752,maybe,maybe,no,False,maybe,True,"Answer: no
+Justification: The abstract states that the recurrence sites were the operative scar and chest wall, but does",9.084352254867554,791,24
+g1-2503176,2503176,yes,yes,no,False,maybe,False,"Answer: no
+Justification: The abstract compares serum inhibin concentrations before and after evacuation of the mole but does not",10.597174882888794,848,24
+g1-22972546,22972546,no,no,no,True,no,True,"Answer: no
+Justification: The overall agreement between the assessors (AD vs. MR) was poor (Kappa K",12.74151062965393,924,24
+g1-18955431,18955431,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The treatment group showed significant improvements over time for depression, mobility, and social participation.",11.882267475128174,868,24
+g1-27928673,27928673,yes,yes,no,False,maybe,False,"Answer: no
+Justification: The abstract states that previous studies have shown elevated C-section rates but does not provide",11.344386100769043,867,24
+g1-21190419,21190419,no,no,no,True,no,True,"Answer: no
+Justification: There was no significant difference (p = 0.585) between NT",11.7901611328125,896,24
+g1-9142039,9142039,yes,yes,yes,True,maybe,False,"Answer: yes
+Justification: The study assessed the relationship between the experience of pediatric housestaff and tests ordered by",10.458942651748657,867,24
+g1-18375490,18375490,no,no,no,True,no,True,"Answer: no
+Justification: The study identified errors in participant reporting of intact hCG results as total beta hCG and vice",10.577680826187134,846,24
+g1-24622801,24622801,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: Antibacterial and antibiofilm activity were determined by broth microdilution and a crystal",12.200477123260498,864,24
+g1-21904069,21904069,no,no,no,True,no,True,"Answer: no
+Justification: The CT angiography revealed no effective direct or indirect communication between the perfused cadaveric arteries",11.00157904624939,876,24
+g1-26298839,26298839,yes,yes,maybe,False,maybe,False,"Answer: maybe
+Justification: The abstract does not explicitly state the effectiveness of acupuncture in treating phonotraumatic vocal fold",12.382166624069214,922,24
+g1-19664156,19664156,yes,yes,maybe,False,maybe,False,"Answer: maybe
+Justification: The abstract states the aim was to evaluate whether searching Google with disease-related terms was",11.689656972885132,860,24
+g1-23794696,23794696,no,no,yes,False,maybe,False,"Answer: yes
+Justification: The study investigated the effect of bracket-ligature combination on the amount of orthodontic space",10.899644374847412,875,24
+g1-16361634,16361634,maybe,maybe,maybe,True,maybe,True,"Answer: maybe
+Justification: The study evaluated the protein expression of MSH2, MSH6, and ML",11.449829578399658,879,24
+g1-27050505,27050505,yes,yes,no,False,no,False,"Answer: no
+Justification: The abstract states that the mean age was higher in the control group, suggesting that age",10.998561382293701,880,24
+g1-26175531,26175531,no,no,no,True,no,True,"Answer: no
+Justification: Aspiration thrombectomy was not associated with a significant reduction in the risk of mortality or",13.270810842514038,945,24
+g1-24139705,24139705,yes,yes,no,False,no,False,"Answer: no
+Justification: The abstract indicates that the benefit of telemonitoring/teleconsultation on HbA1",14.23739218711853,1012,24
+g1-12790890,12790890,maybe,maybe,no,False,maybe,True,"Answer: no
+Justification: The abstract states that Bax immunopositivity was increased in almost all neurons, and fract",11.080686330795288,869,24
+g1-20602101,20602101,no,no,no,True,no,True,"Answer: no
+Justification: The multivariate analysis showed that stage was a significant predictor of survival, suggesting that hypoalbumin",11.290184497833252,889,24
+g1-22382608,22382608,no,no,no,True,maybe,False,"Answer: no
+Justification: The study aimed to identify dopaminergic degeneration in patients with PD and distinguish them from",11.76400876045227,915,24
+g1-14627582,14627582,no,no,maybe,False,maybe,False,"Answer: maybe
+Justification: The abstract details the effectiveness and feasibility of double reading barium enemas but does not explicitly",11.479846954345703,869,24
+g1-25614468,25614468,no,no,no,True,yes,False,"Answer: no
+Justification: EUS showed higher sensitivity (94%) than MDCT and MRI (65",10.885536432266235,878,24
+g1-26686513,26686513,maybe,maybe,no,False,no,False,"Answer: no
+Justification: The study compared non-cycloplegic and cycloplegic spherical equivalent (SE)",12.29538106918335,962,24
+g1-17276182,17276182,yes,yes,no,False,no,False,"Answer: no
+Justification: The study found no statistically significant differences between wild-type and mutant channel kinetics at baseline",10.924170732498169,876,24
+g1-8375607,8375607,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: Breast-feeding was related to lower levels of childhood illness both in the first and the",9.776721715927124,851,24
+g1-11034241,11034241,maybe,maybe,no,False,maybe,True,"Answer: no
+Justification: The abstract states that routine FS is costly, increases operative time, and is subject to",11.962653398513794,878,24
+g1-19145527,19145527,maybe,maybe,no,False,maybe,True,"Answer: no
+Justification: The abstract states that 82.7% of EMS professionals felt that EMS professionals",11.793639898300171,863,24
+g1-24747511,24747511,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The abstract states that depression groups exhibited greater difficulties removing irrelevant emotional material from working memory compared",9.500084638595581,820,24
+g1-10223070,10223070,maybe,maybe,maybe,True,maybe,True,"Answer: maybe
+Justification: The review of the literature yielded estimates of risk, but the abstract does not provide a",10.984859466552734,839,24
+g1-23234860,23234860,no,no,no,True,maybe,False,"Answer: no
+Justification: The abstract states that the purpose of the study was to evaluate whether time to primary treatment",11.570336103439331,894,24
+g1-10966337,10966337,yes,yes,maybe,False,maybe,False,"Answer: maybe
+Justification: The abstract describes a descriptive comparison of prospectively collected data on the usefulness of short stay",12.990556001663208,900,24
+g1-20197761,20197761,maybe,maybe,no,False,no,False,"Answer: no
+Justification: Experts were less likely than nonexperts to endorse IBS as a diagnosis of exclusion (8",10.834450721740723,851,24
+g1-8200238,8200238,no,no,no,True,no,True,"Answer: no
+Justification: The study evaluated whether early postoperative feeding was possible after laparotomy and colorectal resection, and",12.093881368637085,891,24
+g1-25793749,25793749,maybe,maybe,maybe,True,maybe,True,"Answer: maybe
+Justification: The abstract compares self-reported physical and psychological symptom burden between the two samples but does",11.959959030151367,876,24
+g1-25487603,25487603,yes,yes,no,False,no,False,"Answer: no
+Justification: The abstract describes a sustained increase in cases in males, particularly those without a history of",12.709268569946289,916,24
+g1-12805495,12805495,maybe,maybe,no,False,no,False,"Answer: no
+Justification: The decision-analysis model compared the expected values of warfarin versus no anticoagulation for patients",11.368864297866821,852,24
+g1-22668852,22668852,no,no,no,True,maybe,False,"Answer: no
+Justification: The abstract states that calorie intake was adjusted during feeding to maintain stable weight, implying that",10.59144902229309,876,24
+g1-18948835,18948835,yes,yes,yes,True,no,False,"Answer: yes
+Justification: Neuromedin U stimulated somatostatin secretion from isolated pancreatic islets, and the parac",11.062909841537476,865,24
+g1-8921484,8921484,no,no,no,True,no,True,"Answer: no
+Justification: At full term, the parameters of the birthweight distributions were robust to gestational age mis",9.60191559791565,849,24
+g1-27394685,27394685,no,no,yes,False,yes,False,"Answer: yes
+Justification: The study determined correlations between humeral and glenoid defects using quantitative radiological criteria.",10.660253047943115,874,22
+g1-15095519,15095519,no,no,no,True,maybe,False,"Answer: no
+Justification: No statistically significant differences were found between RNs and RDs in typical carbohydrate recommendations,",10.477364540100098,854,24
+g1-24487044,24487044,yes,yes,maybe,False,maybe,False,"Answer: maybe
+Justification: The abstract evaluated the cost-effectiveness of using disease-modifying OA drugs for knee",11.993245124816895,894,24
+g1-14612308,14612308,no,no,no,True,no,True,"Answer: no
+Justification: The correlation between PRISM and LOS was weak (Spearman and Pearson coefficients of",11.365269899368286,921,24
+g1-21166749,21166749,no,no,no,True,no,True,"Answer: no
+Justification: Sequential case number was not significant in correlating with overall mortality.",9.093356609344482,845,19
+g1-17894828,17894828,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The study examined the relationship between serum ACE activity and the incidence of severe hypoglycaemia",12.074480772018433,907,24
+g1-23414523,23414523,no,no,no,True,no,True,"Answer: no
+Justification: The abstract states that the study aimed to examine the effects of binge alcohol consumption during early",10.172951698303223,846,24
+g1-25985014,25985014,no,no,no,True,no,True,"Answer: no
+Justification: The percentage of patients in normal sinus rhythm off-antiarrhythmic drugs did not differ",12.279010772705078,931,24
+g1-23264436,23264436,yes,yes,no,False,maybe,False,"Answer: no
+Justification: The abstract studies the variation of follow-up by patient factors and year of device implantation",12.71004056930542,982,24
+g1-14976655,14976655,yes,yes,no,False,maybe,False,"Answer: no
+Justification: The abstract reviewed the etiopathogenesis, risk factors, evolution, and prevention of post",11.43474006652832,879,24
+g1-24434052,24434052,maybe,maybe,yes,False,maybe,True,"Answer: yes
+Justification: There is a significant difference in the observed versus expected values for 0-1 mm",13.4858078956604,939,24
+g1-22324545,22324545,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The abstract states that polymorphisms in ESR1 and ESR2 genes are associated with intermediate or",13.708683490753174,969,24
+g1-16538201,16538201,maybe,maybe,yes,False,yes,False,"Answer: yes
+Justification: The abstract shows that the technical success rate for PTA of stenosed iliac arteries was",11.856035709381104,923,24
+g1-24995509,24995509,maybe,maybe,yes,False,maybe,True,"Answer: yes
+Justification: The study investigated the association between age-related macular degeneration (AMD) and the polymorphisms",13.679977416992188,962,24
+g1-11411430,11411430,maybe,maybe,no,False,maybe,True,"Answer: no
+Justification: The abstract indicates that the pregnancy rate was significantly higher in the group with baseline antral",10.391667127609253,896,24
+g1-11296674,11296674,maybe,maybe,no,False,no,False,"Answer: no
+Justification: The abstract analyzes the characteristics of prostate and lung tumors and their association with other sites,",7.358321666717529,715,24
+g1-23386371,23386371,maybe,maybe,maybe,True,maybe,True,"Answer: maybe
+Justification: The abstract states the aim was to assess the effect of CPAP on sleep and overall",11.008062362670898,884,24
+g1-15208005,15208005,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The Omega-3 Index was found to be inversely associated with risk for CHD mortality.",10.801774263381958,873,24
+g1-25406780,25406780,yes,yes,yes,True,maybe,False,"Answer: yes
+Justification: The study compared the incidence and severity of IAD between two groups with different skin care",11.007108449935913,875,24
+g1-11247896,11247896,maybe,maybe,no,False,no,False,"Answer: no
+Justification: The abstract states that the relevance of mutation analysis for clinical management of individual patients is open",9.598146200180054,874,24
+g1-12145243,12145243,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: Individuals in the low FPG group had a significantly reduced risk of complications.",10.087029457092285,897,22
+g1-16735905,16735905,maybe,maybe,yes,False,yes,False,"Answer: yes
+Justification: The optimal CPAP pressure increases with an increase in OSA severity, and high CPAP",12.0636727809906,933,24
+g1-19103915,19103915,maybe,maybe,yes,False,maybe,True,"Answer: yes
+Justification: The concept of a HSK was generally viewed as positive, with many benefits identified relating",9.915230512619019,861,24
+g1-15466981,15466981,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The average area under the receiver operating characteristic curve for combination tests was 0.7",10.908734560012817,857,24
+g1-15530261,15530261,yes,yes,no,False,no,False,"Answer: no
+Justification: The adjusted odds ratios for the screened group versus the unscreened group, surveillance versus",12.707538366317749,962,24
+g1-19108857,19108857,yes,yes,no,False,maybe,False,"Answer: no
+Justification: The abstract discusses a putative causative link between Say-Barber-Miller syndrome and tuberculosis",11.908091306686401,854,24
+g1-10749257,10749257,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The percentage of facilities that met quality standards increased from the first inspection to the second inspection",10.585903644561768,870,24
+g1-11978239,11978239,yes,yes,no,False,no,False,"Answer: no
+Justification: The abstract shows that a significant proportion of patients with PUD received eradication therapy, and",10.983975410461426,898,24
+g1-15774570,15774570,no,no,no,True,maybe,False,"Answer: no
+Justification: The abstract found that private referral rates were lower in patients from the most deprived fifth of",10.669393539428711,891,24
+g1-18534072,18534072,no,no,yes,False,yes,False,"Answer: yes
+Justification: Regression analyses determined whether total use was associated with structural characteristics of the practice.",10.588038206100464,845,22
+g1-24827404,24827404,no,no,yes,False,yes,False,"Answer: yes
+Justification: The study compared mean percentage excess body weight loss across three groups defined by resected",12.486170053482056,1001,24
+g1-21823940,21823940,no,no,no,True,maybe,False,"Answer: no
+Justification: For 7 (13.5%) of the participants, the MTO records",9.495529174804688,862,24
+g1-26778755,26778755,maybe,maybe,no,False,maybe,True,"Answer: no
+Justification: Significant differences were observed between the 5 patients with vaginal involvement and the remaining 1",11.259046077728271,929,24
+g1-20871246,20871246,maybe,maybe,no,False,no,False,"Answer: no
+Justification: The ability of the Young-Burgess system to predict mortality only approached statistical significance (",9.607874393463135,870,24
+g1-24481006,24481006,yes,yes,yes,True,yes,True,"Answer: yes
+Justification: The radiographic assessment recorded lesions with or without cavitation, and the study estimated that sensitivity was",10.575347900390625,871,24
+g1-9278754,9278754,yes,yes,yes,True,maybe,False,"Answer: yes
+Justification: The study determined that head and neck-specific health status domains were distinct from those assessed",9.8799467086792,843,24
+g1-24318956,24318956,yes,yes,no,False,no,False,"Answer: no
+Justification: In the multivariate analysis adjusting for age, race, PSA screening, and family history of",9.782963752746582,866,24

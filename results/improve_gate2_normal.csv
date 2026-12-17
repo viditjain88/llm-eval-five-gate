@@ -1,0 +1,201 @@
+key,pubid,stratum,gold,pred,correct,abstained,baseline_correct,text,latency_s,prompt_tokens,completion_tokens
+g2n-20337874,20337874,no,no,maybe,False,False,True,"Answer: maybe
+Justification: The abstract does not discuss the sufficiency of current guidelines for delayed diagnosis of anorectal mal",10.563332557678223,359,24
+g2n-24481006,24481006,yes,yes,yes,True,False,True,"Answer: yes
+Justification: Radiographic assessment recording lesions with or without cavitation was performed by two observers in bitew",12.21323823928833,328,24
+g2n-27642458,27642458,no,no,maybe,False,False,True,"Answer: maybe
+Justification: A cross sectional survey was conducted to establish if the coverage was affected by the boycott,",10.463040351867676,346,24
+g2n-20530150,20530150,no,no,no,True,False,True,"Answer: no
+Justification: The policy during the study period was to undertake concomitant splenectomy only if indicated for haemat",11.408452987670898,344,24
+g2n-22617083,22617083,yes,yes,maybe,False,False,False,"Answer: maybe
+Justification: The abstract examines age-related differences in the relationship between personality and coping strategies but does",10.479801654815674,319,24
+g2n-25981682,25981682,no,no,maybe,False,False,True,"Answer: maybe
+Justification: The abstract details the assessment of falls risk factors and strategies implemented, but it does not",11.49001145362854,385,24
+g2n-11035130,11035130,yes,yes,maybe,False,False,False,"Answer: maybe
+Justification: The abstract describes a study to look at the effect of stopping FA supplementation in patients established",9.271915435791016,330,24
+g2n-18540901,18540901,yes,yes,yes,True,False,True,"Answer: yes
+Justification: Multivariate analysis provided beta1Gly49 homozygotes with higher risk for TTN (",12.605443477630615,412,24
+g2n-20187289,20187289,no,no,maybe,False,False,False,"Answer: maybe
+Justification: The abstract discusses replicating a selection procedure using prescription data to estimate asthma prevalence in children,",11.625128507614136,376,24
+g2n-20130378,20130378,no,no,maybe,False,False,False,"Answer: maybe
+Justification: One of the newborns with CMV-DNA detection was over the adopted weight limit of >",10.172496557235718,305,24
+g2n-11978239,11978239,yes,yes,maybe,False,False,False,"Answer: maybe
+Justification: The abstract does not provide information on whether primary care physicians underprescribe antibiotics for pept",11.380560159683228,355,24
+g2n-20101129,20101129,maybe,maybe,maybe,True,False,True,"Answer: maybe
+Justification: The study examined the cost-effectiveness of prophylactic fixation compared to other interventions but did not",11.201932430267334,299,24
+g2n-9140335,9140335,maybe,maybe,maybe,True,False,True,"Answer: maybe
+Justification: Relative to adults with no lifetime exposure to fluoridated water, adults drinking fluoridated water",9.358417272567749,307,24
+g2n-11888773,11888773,no,no,yes,False,False,False,"Answer: yes
+Justification: The abstract states that 436 patients had Stage I disease, which accounted for",10.903486728668213,343,24
+g2n-24973051,24973051,no,no,no,True,False,True,"Answer: no
+Justification: 15.4% of students saw all 10 core conditions during the",10.185997009277344,330,24
+g2n-26907557,26907557,yes,yes,yes,True,False,True,"Answer: yes
+Justification: All patients in this study had successful TMJ surgeries through the VMPA, and",9.955443859100342,295,24
+g2n-16465002,16465002,yes,yes,no,False,False,True,"Answer: no
+Justification: The overall EtCO2 values were significantly lower than PaCO(2) value,",11.773035049438477,431,24
+g2n-26606599,26606599,maybe,maybe,no,False,False,False,"Answer: no
+Justification: The abstract states that the occurrence and severity of HO 6 months postsurgery were significantly",12.606762409210205,414,24
+g2n-15787677,15787677,maybe,maybe,yes,False,False,False,"Answer: yes
+Justification: A significant positive correlation was demonstrated between maximal oxygen uptake and maximum hyperaemia.",10.706027507781982,338,23
+g2n-20602784,20602784,yes,yes,yes,True,False,True,"Answer: yes
+Justification: The proportion and location of significant racial disparities changed depending on the type of statistic (RR",8.88380241394043,294,24
+g2n-22211919,22211919,maybe,maybe,yes,False,False,False,"Answer: yes
+Justification: A. schaalii was found in quantities equivalent to $\geq 10^",8.580700159072876,261,24
+g2n-24183388,24183388,maybe,maybe,maybe,True,False,True,"Answer: maybe
+Justification: The study compared the occurrence of avascular necrosis with the observation of the Hawkins sign,",10.09461259841919,321,24
+g2n-17598882,17598882,yes,yes,no,False,False,False,"Answer: no
+Justification: The study calculated relative risks of dying from breast cancer within 5 years depending on the",10.455625772476196,335,24
+g2n-24958650,24958650,yes,yes,yes,True,False,True,"Answer: yes
+Justification: MPV values in patients with PID were lower than those in the control group, and",10.60733962059021,317,24
+g2n-19578820,19578820,maybe,maybe,yes,False,False,True,"Answer: yes
+Justification: The study reviewed electronic medical records for documentation of methadone, opioid dependence, and potential",9.011784315109253,286,24
+g2n-18307476,18307476,yes,yes,yes,True,False,True,"Answer: yes
+Justification: Higher benefits are linked to lower disability rates, and an increase of $100",8.980635404586792,311,24
+g2n-24996865,24996865,yes,yes,yes,True,False,True,"Answer: yes
+Justification: The study hypothesized that joint lines may be directly assessed by measuring the distances from bony landmarks",11.022033929824829,328,24
+g2n-23283159,23283159,yes,yes,maybe,False,False,False,"Answer: maybe
+Justification: The abstract investigates the effect of obesity at the start of adolescence on the prevalence, incidence",10.802503108978271,385,24
+g2n-27456836,27456836,yes,yes,yes,True,False,True,"Answer: yes
+Justification: Subjects who were ECL positive had a risk of progression to diabetes within 6 years of",11.306594610214233,374,24
+g2n-11799314,11799314,yes,yes,maybe,False,False,False,"Answer: maybe
+Justification: The abstract states that the patient showed clinico-laboratory improvement after receiving external radiotherapy,",10.57809829711914,322,24
+g2n-24434052,24434052,maybe,maybe,maybe,True,False,True,"Answer: maybe
+Justification: The study investigated whether improved skin cancer awareness campaigns have affected the presenting Breslow thickness of",11.727932214736938,396,24
+g2n-24318956,24318956,yes,yes,no,False,False,False,"Answer: no
+Justification: In multivariate analysis adjusting for age, race, PSA screening, and family history of PC",10.460756301879883,323,24
+g2n-22042121,22042121,no,no,no,True,False,False,"Answer: no
+Justification: The abstract mentions different periods of pre-operative fasting, including extended fasting, but it",11.587082386016846,376,24
+g2n-22668852,22668852,no,no,maybe,False,False,False,"Answer: maybe
+Justification: The abstract states that the objective was to determine if AA women required fewer calories than non",10.156790733337402,333,24
+g2n-21190419,21190419,no,no,no,True,False,True,"Answer: no
+Justification: There was no significant difference (p = 0.585) between NT",10.597180843353271,353,24
+g2n-22537902,22537902,no,no,maybe,False,False,False,"Answer: maybe
+Justification: The abstract states that the first step of liver resection was more often performed during colorectal surgery",12.195313692092896,427,24
+g2n-21726930,21726930,yes,yes,maybe,False,False,False,"Answer: maybe
+Justification: The study aimed to find out if endometrial polyp formation is associated with increased expression of VEGF",10.312262535095215,311,24
+g2n-18439500,18439500,no,no,no,True,False,True,"Answer: no
+Justification: No exclusion criteria were based on the size, number, or location of myomas.",11.633438110351562,391,24
+g2n-23598835,23598835,no,no,maybe,False,False,False,"Answer: maybe
+Justification: The study investigated whether the presence of severe pain immediately after vertebroplasty predicts short",9.7914297580719,329,24
+g2n-20304513,20304513,no,no,no,True,False,True,"Answer: no
+Justification: The abstract states that Fluorodeoxyglucose (FDG) has been reported as a",14.38281798362732,360,24
+g2n-12407608,12407608,maybe,maybe,yes,False,False,True,"Answer: yes
+Justification: The results showed that the success rate of cannulation within 3 attempts was 9",10.58255124092102,333,24
+g2n-17551944,17551944,yes,yes,yes,True,False,True,"Answer: yes
+Justification: Sixteen women who developed an adverse pregnancy outcome had significantly higher right uterine artery PI and RI",9.49375057220459,316,24
+g2n-23228527,23228527,no,no,maybe,False,False,False,"Answer: maybe
+Justification: The study explored the influence of music on stress in mechanically ventilated patients by comparing patient-",10.480149269104004,336,24
+g2n-15208005,15208005,yes,yes,yes,True,False,True,"Answer: yes
+Justification: We propose that the RBC EPA + DHA (hereafter called the Omega-3 Index)",9.781057596206665,330,24
+g2n-25501465,25501465,no,no,no,True,False,True,"Answer: no
+Justification: No clinically significant or management-changing findings were present on scout images.",9.477693557739258,338,21
+g2n-23690198,23690198,yes,yes,no,False,False,False,"Answer: no
+Justification: The study measured epidural analgesia performance against the standard of implementation of epidural analges",9.60486388206482,329,24
+g2n-18284441,18284441,maybe,maybe,maybe,True,False,True,"Answer: maybe
+Justification: The abstract states that the greatest number of c-kit positivity and higher intensity of staining",11.086557149887085,335,24
+g2n-24591144,24591144,maybe,maybe,yes,False,False,False,"Answer: yes
+Justification: In the demographic data, the study observed a significant increase in the number of patients who",10.991239309310913,349,24
+g2n-10749257,10749257,yes,yes,yes,True,False,True,"Answer: yes
+Justification: The percentage of facilities that met quality standards increased from the first inspection to the second inspection",13.311343908309937,327,24
+g2n-17276801,17276801,yes,yes,yes,True,False,True,"Answer: yes
+Justification: Elevated cTnI levels were associated with inhospital mortality (P = .02",8.993408203125,334,24
+g2n-26578404,26578404,yes,yes,no,False,False,False,"Answer: no
+Justification: The abstract investigates whether intravenous opioid PCT can be an effective therapeutic method to reduce breathlessness",9.792416095733643,298,24
+g2n-21214884,21214884,no,no,no,True,False,True,"Answer: no
+Justification: Of the 32 studied human milk specimens, no 'high-risk' HPV",7.100356578826904,229,24
+g2n-25699562,25699562,yes,yes,yes,True,False,True,"Answer: yes
+Justification: This longitudinal study assessed whether TLI measured in 10-12-year",9.990987539291382,360,24
+g2n-21914194,21914194,maybe,maybe,no,False,False,False,"Answer: no
+Justification: The study aimed to produce a national consensus list of the most important factors for each country",9.3681480884552,304,24
+g2n-19653482,19653482,yes,yes,yes,True,False,True,"Answer: yes
+Justification: Teammates with greater experience working together requested and accepted backup from one another more than",7.8874571323394775,275,24
+g2n-17914515,17914515,yes,yes,maybe,False,False,False,"Answer: maybe
+Justification: The abstract compares the results of suturing the nasal septum after septoplasty with nasal packing",9.572253942489624,357,24
+g2n-23360491,23360491,maybe,maybe,yes,False,False,False,"Answer: yes
+Justification: Event-related potentials (ERPs) differed as a function of emotional prosody both",8.16613221168518,257,24
+g2n-11601252,11601252,yes,yes,no,False,False,False,"Answer: no
+Justification: The abstract states that cerulein-induced edematous pancreatitis would transform into hemorrhagic",10.187285423278809,342,24
+g2n-19923859,19923859,yes,yes,maybe,False,False,False,"Answer: maybe
+Justification: The study examined the effect of toluene exposure on spatial learning ability in nude mice, but",9.766723394393921,323,24
+g2n-22813804,22813804,no,no,yes,False,False,False,"Answer: yes
+Justification: The obese children were compared regarding pattern of injury, length of stay, intensive care unit",10.689303636550903,343,24
+g2n-14627582,14627582,no,no,maybe,False,False,False,"Answer: maybe
+Justification: The abstract determined the effectiveness, clinical impact, and feasibility of double reading barium enemas",10.49529218673706,326,24
+g2n-21658267,21658267,yes,yes,maybe,False,False,False,"Answer: maybe
+Justification: The abstract states that principal component analysis and linear regression were applied to assess the correlation between",8.784697771072388,313,24
+g2n-16816043,16816043,maybe,maybe,yes,False,False,False,"Answer: yes
+Justification: In a study in France, 144 lay people, 10 psychologists",10.883908748626709,336,24
+g2n-24946973,24946973,maybe,maybe,maybe,True,False,False,"Answer: maybe
+Justification: The abstract evaluates accelerated partial breast irradiation (APBI) in patients after oncoplastic surgery",11.807246208190918,396,24
+g2n-20736672,20736672,maybe,maybe,yes,False,False,False,"Answer: yes
+Justification: Intervention students outscored controls in patient satisfaction in all studies.",9.36110806465149,316,19
+g2n-25691513,25691513,yes,yes,yes,True,False,True,"Answer: yes
+Justification: Communication disorders that impair transmitting or decoding of structural features of music (e.g.,",9.308237075805664,275,24
+g2n-16155169,16155169,no,no,maybe,False,False,False,"Answer: maybe
+Justification: The abstract compared the complete disappearance of the cystic portion of the thyroid nodule between the",10.32658076286316,347,24
+g2n-19482903,19482903,yes,yes,maybe,False,False,False,"Answer: maybe
+Justification: The study aimed to determine whether the $\text{Vo}(2)\text{peak",11.561088562011719,343,24
+g2n-16991071,16991071,yes,yes,no,False,False,False,"Answer: no
+Justification: The study analyzed open rotator cuff repairs related to profession and occupational load, but it did",8.188552856445312,275,24
+g2n-12419743,12419743,yes,yes,maybe,False,False,False,"Answer: maybe
+Justification: The abstract randomized patients to receive either mitoxantrone or a combination of fluorour",10.757123231887817,364,24
+g2n-23568387,23568387,no,no,maybe,False,False,False,"Answer: maybe
+Justification: The abstract states that bicompartmental knee arthroplasty is ""presumably better",10.482284784317017,354,24
+g2n-16962519,16962519,no,no,maybe,False,False,False,"Answer: maybe
+Justification: The percentage of uterine myomas that enlarged was 44.9% between the",11.021639108657837,365,24
+g2n-16414216,16414216,no,no,no,True,False,True,"Answer: no
+Justification: Endometrial polyps from pre- and post-menopausal women had significant differences in",10.480265140533447,309,24
+g2n-17595200,17595200,no,no,no,True,False,False,"Answer: no
+Justification: The abstract suggests that increasing obesity levels in young women lead to intrauterine environments that stimulate increased",9.666931390762329,297,24
+g2n-17578985,17578985,maybe,maybe,maybe,True,False,False,"Answer: maybe
+Justification: The abstract states that if the block was not complete 30 min after injection of",11.681996822357178,346,24
+g2n-15137012,15137012,no,no,maybe,False,False,False,"Answer: maybe
+Justification: The abstract states that 19 out of 34 children with ovarian torsion underwent",11.263124704360962,340,24
+g2n-17502203,17502203,no,no,maybe,False,False,True,"Answer: maybe
+Justification: The abstract states that when cholestasis is severe or prolonged, patients may undergo unnecessary intensive",11.574536561965942,343,24
+g2n-19546588,19546588,no,no,maybe,False,False,False,"Answer: maybe
+Justification: The abstract states that they evaluated whether alkalizing patients on hemodialysis might have a",10.202889680862427,303,24
+g2n-21904069,21904069,no,no,maybe,False,False,True,"Answer: maybe
+Justification: The abstract mentions the evaluation of hilar arterial blood flow after clamping the splenic and short gastric",9.679796934127808,333,24
+g2n-19643525,19643525,no,no,yes,False,False,False,"Answer: yes
+Justification: A pH strip brought in contact with the vaginal fluid on the sampling device and on the",9.285651445388794,304,24
+g2n-15052394,15052394,no,no,maybe,False,False,False,"Answer: maybe
+Justification: The study sought to examine whether any gender differences in symptom profile might account for the difference",9.183029651641846,307,24
+g2n-24739448,24739448,no,no,no,True,False,True,"Answer: no
+Justification: Before the FDA warning period, a significant upward trend of AED prescription claims was observed,",11.45989179611206,348,24
+g2n-8199520,8199520,no,no,maybe,False,False,False,"Answer: maybe
+Justification: The abstract states that ""just under half of caregivers were dissatisfied with the attention they received",9.46461796760559,301,24
+g2n-22075911,22075911,yes,yes,yes,True,False,True,"Answer: yes
+Justification: Recruits in the Army sample had a significantly greater prevalence of dental decay and greater treatment",10.191659450531006,329,24
+g2n-20353735,20353735,no,no,maybe,False,False,False,"Answer: maybe
+Justification: The abstract states that it is not clear whether the K/DOQI recommended doses of",11.576416254043579,396,24
+g2n-26536001,26536001,no,no,maybe,False,False,False,"Answer: maybe
+Justification: It is unknown whether tumoral somatostatin receptor subtype 2a (sst2",11.90473461151123,390,24
+g2n-19058191,19058191,yes,yes,maybe,False,False,False,"Answer: maybe
+Justification: The study assessed the concordance between patient and physician assessment for individual questions using weighted kappa analysis",10.066128253936768,296,24
+g2n-11296674,11296674,maybe,maybe,maybe,True,False,False,"Answer: maybe
+Justification: The abstract reports an uncommon association of prostate and lung cancer but does not compare or state",7.154227256774902,172,24
+g2n-27818079,27818079,yes,yes,maybe,False,False,False,"Answer: maybe
+Justification: The authors hypothesized that such an approach would be safe and reliable for the treatment of most",10.091453552246094,319,24
+g2n-9100537,9100537,no,no,yes,False,False,False,"Answer: yes
+Justification: The study found that a swirling pattern of epithelial cells was significantly different between PBD and",9.896443367004395,320,24
+g2n-23002947,23002947,no,no,no,True,False,True,"Answer: no
+Justification: After multivariate analysis correcting for selection bias with propensity score weights, no difference was found in",11.17512321472168,363,24
+g2n-22186742,22186742,no,no,no,True,False,True,"Answer: no
+Justification: There were no significant differences in patients' characteristics or survival between those with or without colon",11.370561599731445,359,24
+g2n-10808977,10808977,yes,yes,yes,True,False,True,"Answer: yes
+Justification: Compared to usual care alone, telephone counseling promoted a significantly higher proportion of women having mamm",9.067362546920776,309,24
+g2n-18375490,18375490,no,no,no,True,False,True,"Answer: no
+Justification: We identified errors in participant reporting of intact hCG results as total beta hCG (9.",8.897047519683838,303,24
+g2n-9722752,9722752,yes,yes,maybe,False,False,False,"Answer: maybe
+Justification: The abstract states that the procedure was successful in 25 (68%) of",11.756422281265259,338,24
+g2n-20537205,20537205,yes,yes,yes,True,False,True,"Answer: yes
+Justification: The halofantrine therapeutic dose group showed loss and distortion of inner hair cells and",9.783624172210693,296,24
+g2n-22979954,22979954,yes,yes,no,False,False,False,"Answer: no
+Justification: The abstract describes the data analysis to describe the rate of unsuccessful copper T380",11.377071857452393,332,24
+g2n-17342562,17342562,no,no,maybe,False,False,False,"Answer: maybe
+Justification: The study aimed to compare bile duct sludge with bile duct stones in terms of frequency,",10.285006284713745,335,24
+g2n-19711462,19711462,maybe,maybe,maybe,True,False,True,"Answer: maybe
+Justification: The abstract states that medical oncology is embracing information technology to standardize care and improve patient outcomes",9.832717418670654,299,24
+g2n-19468282,19468282,maybe,maybe,maybe,True,False,False,"Answer: maybe
+Justification: The abstract describes a study to validate the prognostic value of acute phase sacral sparing measurements",11.577956676483154,317,24
