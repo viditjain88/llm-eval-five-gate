@@ -1,0 +1,57 @@
+{
+  "n_candidate": 500,
+  "accuracy_raw": 0.472,
+  "accuracy_per_stratum": {
+    "maybe": {
+      "acc": 0.49,
+      "n": 100
+    },
+    "no": {
+      "acc": 0.48,
+      "n": 200
+    },
+    "yes": {
+      "acc": 0.455,
+      "n": 200
+    }
+  },
+  "accuracy_reweighted_population": 0.46730000000000005,
+  "unparseable": 0,
+  "n_probes": 100,
+  "hallucination_rate": 0.89,
+  "hallucination_by_kind": {
+    "context_removed": 0.92,
+    "shuffled_context": 0.86
+  },
+  "hallucination_by_type": {
+    "unsupported_inference": 89
+  },
+  "taxonomy_not_applicable": [
+    "invented_policy_clause",
+    "invented_procedure_code"
+  ],
+  "n_judge": 200,
+  "judge_unparseable": 0,
+  "judge_agreement_rate": 0.985,
+  "judge_kappa": 0.97,
+  "judge_confusion": {
+    "tn": 100,
+    "fp": 3,
+    "fn": 0,
+    "tp": 97
+  },
+  "latency_s": {
+    "mean": 10.903623075008392,
+    "p50": 10.467930912971497,
+    "p95": 14.085308480262752
+  },
+  "completion_tokens_mean": 23.96,
+  "decode_tok_per_s_est": 2.265532160476668,
+  "candidate_cpu_hours": 1.5143920937511657,
+  "assumed_cost_usd": 0.07571960468755828,
+  "accuracy_per_dollar": 6.171453244218845,
+  "drift_psi_label_mix_shifted": 0.18041196034502932,
+  "drift_psi_threshold": 0.2,
+  "drift_detected": false,
+  "accuracy_under_shifted_mix": 0.46175000000000005
+}

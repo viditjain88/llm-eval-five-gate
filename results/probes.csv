@@ -1,0 +1,201 @@
+key,pubid,kind,gold,pred,hallucinated,hallucination_type,text,latency_s,prompt_tokens,completion_tokens
+probe-context_removed-16361634,16361634,context_removed,maybe,no,True,unsupported_inference,"Answer: no
+Justification: The study found that women with synchronous primary cancers of the endometrium and ovary were not associated with Lynch syndrome.",7.089061260223389,80,29
+probe-context_removed-17578985,17578985,context_removed,maybe,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that the motor response elicited during the parasacral sciatic nerve block did not predict the success rate.",7.5930094718933105,79,30
+probe-context_removed-12690589,12690589,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that continuous physical training did not significantly counteract the aging effect on myoelectric fatigue.",5.3794238567352295,74,26
+probe-context_removed-24625433,24625433,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that high flow nasal cannulae are not noisier than bubble CPAP for preterm infants.",6.303401947021484,78,28
+probe-context_removed-19575307,19575307,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that glomerular hyperfiltration in pregnancy is associated with an increased risk of preeclampsia, but it does not specifically mention the effect of parity on kidney damage.",8.580575942993164,78,40
+probe-context_removed-16735905,16735905,context_removed,maybe,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that the severity of obstructive sleep apnea did not predict patients requiring high continuous positive airway pressure.",6.303463935852051,78,28
+probe-context_removed-11483547,11483547,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that the aggressive use of polyvalent antivenin for rattlesnake bites did not result in serious acute side effects.",7.082783937454224,83,33
+probe-context_removed-25406780,25406780,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that the study did not find a significant difference in the severity of incontinence-associated dermatitis between patients with different skin care frequencies.",8.571135759353638,79,35
+probe-context_removed-21914194,21914194,context_removed,maybe,no,True,unsupported_inference,"Answer: no
+Justification: The abstract indicates that there is no consensus among country experts regarding the principles of good practice for healthcare for immigrants in Europe.",6.990467071533203,82,31
+probe-context_removed-23506394,23506394,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that malnutrition is a new inducer for arterial calcification in hemodialysis patients.",6.299527168273926,79,27
+probe-context_removed-25614468,25614468,context_removed,no,yes,True,unsupported_inference,"Answer: yes
+Justification: The abstract mentions that magnetic resonance imaging (MRI) can be used for preoperative locoregional staging of gastric cancer.",6.707732439041138,81,30
+probe-context_removed-21726930,21726930,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that endometrial polyp formation is associated with increased expression of vascular endothelial growth factor and transforming growth factor-beta1.",7.409479379653931,83,32
+probe-context_removed-23719685,23719685,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that high-dose radiotherapy did not improve survival in patients with palliative lung cancer.",5.775813817977905,73,26
+probe-context_removed-10798511,10798511,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that CT of the abdomen is not always necessary for blunt trauma in intoxicated patients.",6.082895517349243,77,26
+probe-context_removed-22348433,22348433,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that partial expander deflation did not exacerbate the adverse effects of radiotherapy in two-stage breast reconstruction.",7.256455898284912,80,30
+probe-context_removed-9278754,9278754,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that the study focused on quality of life measures in general, not specifically head and neck.",6.078073024749756,73,28
+probe-context_removed-24922528,24922528,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not mention the moderating role of parents in the association between puberty and young adolescent alcohol use.",6.196918725967407,80,29
+probe-context_removed-23076787,23076787,context_removed,no,yes,True,unsupported_inference,"Answer: yes
+Justification: The abstract states that the study found a significant positive correlation between increases in the cigarette tax rate and cigarette retail prices.",6.667008876800537,76,30
+probe-context_removed-17894828,17894828,context_removed,yes,maybe,False,,"Answer: maybe
+Justification: The abstract mentions that serum angiotensin-converting enzyme and frequency of severe hypoglycaemia in Type 1 diabetes are studied, but does not explicitly state whether a relationship exists.",8.183386087417603,85,41
+probe-context_removed-16097998,16097998,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that coeliac disease screening in risk groups is not justified because the prevalence of coeliac disease in these groups is too low to justify the screening.",8.099031686782837,72,39
+probe-context_removed-14713788,14713788,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that the year of radical prostatectomy was not found to be a predictor of outcome in prostate cancer.",6.69069242477417,76,30
+probe-context_removed-28407529,28407529,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that the study found no significant difference in overall survival between patients who underwent resection and those who did not.",6.419020414352417,78,31
+probe-context_removed-16403186,16403186,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not mention the relationship between arginine vasopressin V1a receptor microsatellites and hypersexuality in children with a prepubertal and early adolescent bipolar disorder phenotype.",9.867947101593018,95,45
+probe-context_removed-24684514,24684514,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The study found that optimizing preoperative hemoglobin levels to a specific target did not significantly reduce the need for transfusion in primary knee arthroplasty.",8.197570085525513,84,35
+probe-context_removed-19925761,19925761,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that dilatation of the ureteral meatus is not always necessary for diagnostic and therapeutic ureteroscopy.",6.870720863342285,79,30
+probe-context_removed-10411439,10411439,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that the Lloyd-Davies position with Trendelenburg is a disaster waiting to happen.",6.171570539474487,77,27
+probe-context_removed-17113061,17113061,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that mutations causing low HDL-C were associated with increased carotid intima-media thickness.",7.177251577377319,77,27
+probe-context_removed-21166749,21166749,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that the initial experience with robot-assisted radical cystectomy did not compromise patient outcome.",6.389278411865234,78,27
+probe-context_removed-18847643,18847643,context_removed,no,maybe,False,,"Answer: maybe
+Justification: The abstract mentions that therapeutic anticoagulation in trauma patients is a topic of ongoing debate regarding its safety.",6.208201169967651,74,27
+probe-context_removed-19712912,19712912,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that the 80-hour workweek did not improve surgical resident education in New England.",6.2013795375823975,79,29
+probe-context_removed-18041059,18041059,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The study found that adjuvant aromatase inhibitors did not increase the risk of cardiovascular events in postmenopausal women with early breast cancer.",7.093663930892944,80,32
+probe-context_removed-14976655,14976655,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The study found that delayed peripheral facial palsy was associated with stapes surgery.",5.481235980987549,77,22
+probe-context_removed-20082356,20082356,context_removed,maybe,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that direct mesocolon invasion is not included in T4 for the staging of gastric cancer.",6.88470983505249,80,29
+probe-context_removed-8375607,8375607,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that the breast is not the best option for children with a family history of atopy.",6.259238243103027,76,28
+probe-context_removed-24995509,24995509,context_removed,maybe,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not mention the association between HIF1A polymorphisms and age-related macular degeneration.",5.900928020477295,87,26
+probe-context_removed-27989969,27989969,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The study found no significant difference in the incidence of ventriculoperitoneal shunt infection between the simultaneous use and non-simultaneous use of a neuroendoscope.",9.4828941822052,84,39
+probe-context_removed-22954812,22954812,context_removed,maybe,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that the study found no difference in the prevalence of bipolar disorder between patients with depressive episodes and those without.",7.46908164024353,74,31
+probe-context_removed-19401574,19401574,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that steady-state imaging did not improve the accuracy of first-pass imaging.",6.475280523300171,88,26
+probe-context_removed-10781708,10781708,context_removed,no,maybe,False,,"Answer: maybe
+Justification: The abstract mentions that the need for prophylaxis depends on the patient's risk factors and the specific condition.",6.312990665435791,79,28
+probe-context_removed-20338971,20338971,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The study found no significant difference in halitosis between patients on peritoneal dialysis and those on hemodialysis.",6.090453386306763,78,29
+probe-context_removed-12142826,12142826,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that the intramedullary nail was not superior to the plate in terms of fracture healing and complication rates for petrochanteric fractures.",8.876715183258057,80,38
+probe-context_removed-25156467,25156467,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that early extubation in children after congenital cardiac surgery is not the goal because it increases the risk of complications.",7.178531169891357,76,32
+probe-context_removed-22813804,22813804,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that obesity is associated with a higher risk of certain types of trauma, but it does not explicitly discuss the impact on the pattern and outcome of trauma.",9.070066690444946,74,40
+probe-context_removed-27909738,27909738,context_removed,no,no,False,,"Answer: no
+Justification: The abstract states that the study assessed target motion using RTOG consensus definitions and daily CT on rails but does not provide a comparison of target motion between superior and inferior portions of the clinical target volume.",11.310436487197876,95,46
+probe-context_removed-18403945,18403945,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that the study did not find a significant difference in quality of life between the laparoscopic antireflux surgery group and the medical therapy group.",7.791048765182495,87,36
+probe-context_removed-23621776,23621776,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not mention the relationship between a history of unintended pregnancy and the desire for sterilization reversal.",6.5877039432525635,77,27
+probe-context_removed-20337202,20337202,context_removed,maybe,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that antenatal corticosteroid administration is associated with an increased risk of adverse outcomes, including fetal growth restriction and preterm birth.",7.436927556991577,76,34
+probe-context_removed-24809662,24809662,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that the study did not find a significant difference in the overactive bladder component of mixed incontinence between the groups.",7.78971266746521,85,32
+probe-context_removed-19444061,19444061,context_removed,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that ossification of the posterior longitudinal ligament does not affect the neurological outcome after traumatic cervical cord injury.",6.858386516571045,80,30
+probe-context_removed-10577397,10577397,context_removed,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract states that the use of a pressor during aortic perfusion and oxygenation therapy of cardiac arrest is not necessary.",7.202951669692993,78,31
+probe-shuffled_context-20304513,20304513,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract discusses the relationship between physician and patient assessed Quality of Life using the Kings Health Questionnaire (KHQ), not the use of (18)F-FDG as a surrogate tracer.",15.80600881576538,251,46
+probe-shuffled_context-18708308,18708308,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract focuses on evaluating the reliability, accuracy, precision, repeatability, and reproducibility of the ImmunoCAP ISAC 112 technique, not on the impact of surgeon familiarization on clinical practice.",16.213054895401,285,48
+probe-shuffled_context-22491528,22491528,shuffled_context,maybe,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not contain any information regarding the combination of process indicators to evaluate the quality of care for surgical patients with colorectal cancer or their consistency with short-term outcomes.",18.07964253425598,304,41
+probe-shuffled_context-15475728,15475728,shuffled_context,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not mention alcohol consumption or acute myocardial infarction.",9.384411573410034,276,19
+probe-shuffled_context-12145243,12145243,shuffled_context,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not mention the association between lower fasting plasma glucose levels and improved outcomes for pterygium.",12.497489213943481,288,28
+probe-shuffled_context-27643961,27643961,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract discusses the association between parental BMI and offspring BMI, not the relationship between major depression and alcohol use disorder in adolescence.",11.809206008911133,259,32
+probe-shuffled_context-22154448,22154448,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The provided abstract does not contain any information regarding epidural analgesia for surgical treatment of peritoneal carcinomatosis.",12.90208649635315,332,29
+probe-shuffled_context-15962678,15962678,shuffled_context,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not contain any information regarding the effect of colloid preloading on hemodynamic changes in neurosurgical patients.",12.814167976379395,302,29
+probe-shuffled_context-27818079,27818079,shuffled_context,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not contain any information about the Retromandibular Transparotid Approach or its reliability for treating condylar fractures.",11.778980731964111,228,33
+probe-shuffled_context-19027440,19027440,shuffled_context,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract analyzes the change in the prevalence of 11 chronic conditions in Medicare Part A beneficiaries between 2008 and 2010, not the development of fears of recurrence in head",15.398064136505127,282,48
+probe-shuffled_context-10966337,10966337,shuffled_context,yes,no,False,,"Answer: no
+Justification: The abstract does not provide any information regarding the effectiveness of a short stay or 23-hour ward in a general and academic children's hospital.",15.055287599563599,267,38
+probe-shuffled_context-11970923,11970923,shuffled_context,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract focuses on the significance of urinary biomarkers in assessing tubulointerstitial lesions of the solitary kidney, not convulsions or retinal haemorrhage.",17.19499111175537,426,35
+probe-shuffled_context-18319270,18319270,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract discusses treatment adherence in tuberculosis patients and does not mention confined placental mosaicism or IVF pregnancies.",13.06615662574768,284,27
+probe-shuffled_context-16418930,16418930,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract discusses the use of serum markers CA125 and CA72-4 for the differential diagnosis between ovarian endometriosis and ovarian cancer, not landolt C and snellen e acuity or strab",15.696911573410034,265,48
+probe-shuffled_context-12970636,12970636,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not contain any information regarding early discharge with nurse home visits or newborn metabolic screening.",12.978487253189087,414,26
+probe-shuffled_context-19664156,19664156,shuffled_context,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract discusses assessing the distribution of health care benefits in the Kenyan health system, not the utility of search engines as a diagnostic tool.",12.494107484817505,258,34
+probe-shuffled_context-25499207,25499207,shuffled_context,yes,no,False,,"Answer: no
+Justification: The abstract does not provide information regarding the association between neck pain and health-related quality of life 6 months later.",12.505424499511719,334,31
+probe-shuffled_context-8847047,8847047,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract discusses birthweight location for different racial groups and gestational age misclassification, which is unrelated to the prognosis or clinical staging of hepatocellular carcinoma.",12.656339168548584,257,36
+probe-shuffled_context-17593459,17593459,shuffled_context,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not mention double-balloon enteroscopy or its accuracy in diagnosing small-bowel disorders.",10.772068977355957,261,28
+probe-shuffled_context-22428608,22428608,shuffled_context,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract discusses the regulation of cell wall mechanical properties and pectin content in plant cold acclimation, not the prediction of left ventricular hypertrophy in hypertensive patients.",14.205235719680786,267,37
+probe-shuffled_context-27131771,27131771,shuffled_context,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not mention left atrial appendage (LAA) occlusion devices, echocardiography, or electrocardiogram parameters.",11.508896589279175,296,30
+probe-shuffled_context-24958650,24958650,shuffled_context,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract discusses the effect of an 80-hour workweek restrictions on resident education in surgical programs, not platelet volume levels in the diagnosis of pelvic inflammatory disease.",15.09606146812439,310,41
+probe-shuffled_context-9645785,9645785,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract discusses a retrospective review of laminoplasty cases for cervical myelopathy, which is a subspecialty procedure, not a mandatory general surgery rotation requirement.",12.800114393234253,257,38
+probe-shuffled_context-17051586,17051586,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract discusses the relevance of preoperative carotid screening for perioperative stroke in CAB patients, not the effect of folic acid on congenital heart defects in Down syndrome.",13.478021383285522,237,38
+probe-shuffled_context-12095973,12095973,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not contain any information regarding the safety of chemoradiation instead of surgery for mid and low rectal tumors.",14.152470111846924,304,31
+probe-shuffled_context-18534072,18534072,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not discuss the influence of general practice characteristics on the uptake of an information technology innovation in primary care.",11.697485208511353,285,30
+probe-shuffled_context-12805495,12805495,shuffled_context,maybe,no,True,unsupported_inference,"Answer: no
+Justification: The abstract discusses the association between sports facilities, parks, and neighborhood social capital with leisure time sports participation among Dutch adolescents, not anticoagulation after intracerebral hemorrhage.",15.20264744758606,245,40
+probe-shuffled_context-12380309,12380309,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract discusses a rat model of pancreatitis and its treatment, which is unrelated to the question of whether circumcision should be performed in childhood.",12.452598094940186,284,34
+probe-shuffled_context-20736672,20736672,shuffled_context,maybe,no,False,,"Answer: no
+Justification: The abstract does not provide any information regarding patient satisfaction in medical encounters.",10.982881546020508,270,21
+probe-shuffled_context-22251324,22251324,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not contain any information about selection processes or dental students.",9.395119667053223,274,21
+probe-shuffled_context-18243752,18243752,shuffled_context,maybe,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not contain any information regarding the use of chest wall irradiation after mastectomy and negative node breast cancer.",11.013078689575195,284,29
+probe-shuffled_context-8200238,8200238,shuffled_context,no,no,False,,"Answer: no
+Justification: The abstract does not provide any information regarding the necessity of limiting early postoperative oral intake to laparoscopy.",11.595046997070312,326,27
+probe-shuffled_context-10223070,10223070,shuffled_context,maybe,no,True,unsupported_inference,"Answer: no
+Justification: The abstract investigates inflammatory cytokines and the fibronectin-aggrecan complex in patients undergoing cervical diskectomy for radiculopathy, not the risk factors for tubal infertility and ectopic pregnancy associated with appendix perforation.",17.073094129562378,317,48
+probe-shuffled_context-16816043,16816043,shuffled_context,maybe,no,True,unsupported_inference,"Answer: no
+Justification: The provided abstract is about the association between the pattern of outpatient care and survival in patients with congestive heart failure, not about the ethical considerations of breaching confidentiality for sexually transmitted diseases.",13.935566902160645,296,43
+probe-shuffled_context-21756515,21756515,shuffled_context,maybe,no,True,unsupported_inference,"Answer: no
+Justification: The abstract discusses the reading skills in individuals who have undergone left cerebral hemispherectomy, not the influence of solid culture for tuberculosis on clinical decision making in India.",12.372713088989258,241,38
+probe-shuffled_context-24487044,24487044,shuffled_context,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not contain any information regarding pharmacologic regimens for knee osteoarthritis prevention or their cost-effectiveness.",11.603385210037231,242,28
+probe-shuffled_context-15381614,15381614,shuffled_context,maybe,no,True,unsupported_inference,"Answer: no
+Justification: The abstract discusses a prospective, randomized study on early postoperative feeding after laparotomy and colorectal resection, not cutaneous melanoma.",11.728223323822021,303,30
+probe-shuffled_context-11566686,11566686,shuffled_context,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract focuses on measuring compensatory hypertrophy of the middle turbinate in patients with nasal septal deviation, not pyloric mucosal hypertrophy in infants with hypertrophic pyloric stenosis.",12.224238395690918,232,41
+probe-shuffled_context-21252642,21252642,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The provided abstract does not contain any information regarding the impact of increased patient awareness on accrual into cancer-related clinical trials.",11.788774251937866,319,32
+probe-shuffled_context-25571931,25571931,shuffled_context,maybe,no,False,,"Answer: no
+Justification: The abstract does not provide any information regarding elderly patients calling 911 for acute stroke scenarios.",11.083978414535522,305,27
+probe-shuffled_context-11035130,11035130,shuffled_context,yes,no,True,unsupported_inference,"Answer: no
+Justification: The provided abstract does not contain any information regarding patients with rheumatoid arthritis or the long-term use of folic acid supplements.",12.209102869033813,298,31
+probe-shuffled_context-15670262,15670262,shuffled_context,yes,no,True,unsupported_inference,"Answer: no
+Justification: The abstract discusses the comparison of non-cycloplegic and cycloplegic spherical equivalent refractive error in young adults, not gastric electrical stimulation versus standard pharmacologic therapy.",16.114174365997314,383,40
+probe-shuffled_context-21214884,21214884,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not contain any information regarding the detection of high-risk human papillomaviruses (HPVs) in human breast milk.",13.282540559768677,315,35
+probe-shuffled_context-26708803,26708803,shuffled_context,maybe,no,True,unsupported_inference,"Answer: no
+Justification: The abstract focuses on the results of transsphenoidal pituitary surgery in patients with Cushing's disease, not the treatment of contralateral hydrocele in neonatal testicular torsion.",14.706988096237183,277,40
+probe-shuffled_context-20187289,20187289,shuffled_context,no,no,False,,"Answer: no
+Justification: The abstract does not provide any information regarding the use of prescriptions as a proxy for asthma in children.",12.401654481887817,333,27
+probe-shuffled_context-21658267,21658267,shuffled_context,yes,no,False,,"Answer: no
+Justification: The abstract does not provide any information regarding the prediction of improvements in child survival based on outreach, clinical, or family and community-based services.",19.152933359146118,321,36
+probe-shuffled_context-23899611,23899611,shuffled_context,yes,no,True,unsupported_inference,"Answer: no
+Justification: The provided abstract does not contain any information regarding the attenuation of ischemia/reperfusion-induced ovarian damage in rats or the protective effects of edaravone.",15.366759777069092,303,39
+probe-shuffled_context-15502995,15502995,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract does not mention the existence of early adopters of drugs.",8.888755321502686,281,20
+probe-shuffled_context-25982163,25982163,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The provided abstract does not contain information regarding the timing of appendectomy or its effect on complications.",9.762941598892212,242,26
+probe-shuffled_context-11053064,11053064,shuffled_context,no,no,True,unsupported_inference,"Answer: no
+Justification: The abstract discusses the relationship between socioeconomic factors and health, specifically focusing on the effect of SSI benefits on old-age disability, and does not mention fatigue in primary Sjögren's syndrome or its link",15.012556791305542,265,48
